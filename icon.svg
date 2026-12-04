@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Najm al-Muhtadi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- Eight-pointed Islamic Star (Rub el Hizb — Najm) -->
+  <g transform="translate(64 64)" fill="none" stroke="url(#gold)" stroke-width="4">
+    <rect x="-32" y="-32" width="64" height="64" rx="4"/>
+    <rect x="-32" y="-32" width="64" height="64" rx="4" transform="rotate(45)"/>
+  </g>
+  <circle cx="64" cy="64" r="22" fill="#064e3b" stroke="url(#gold)" stroke-width="2.5"/>
+  <!-- Crescent & Star inside center -->
+  <path d="M68 51a13 13 0 1 0 0 26 10 10 0 1 1 0-26z" fill="url(#gold)"/>
+  <circle cx="71" cy="64" r="3" fill="#fef3c7"/>
+</svg>

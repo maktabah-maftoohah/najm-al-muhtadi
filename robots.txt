@@ -1,4 +1,33 @@
 User-agent: *
 Allow: /
 
+# Dedicated AI & Web Search Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemaps
 Sitemap: https://maktabah-maftoohah.github.io/najm-al-muhtadi/sitemap.xml
+
+# AI & Large Language Model Discovery Reference (https://llmstxt.org/)
+llms.txt: https://maktabah-maftoohah.github.io/najm-al-muhtadi/llms.txt

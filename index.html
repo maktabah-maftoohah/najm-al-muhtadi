@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi</title>
-  <meta name="description" content="Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي) — Zero-Build Digital Islamic Heritage Library.">
+  <meta name="description" content="Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي) karya Imam Fakhruddin Ibn al-Mu'allim al-Qurasyi (660–725 H) — Edisi digital 2 jilid, 16 bab, lengkap dengan carian penuh, rujukan hal. 551, dan paparan dwi-bahasa Melayu & Inggeris.">
   <link rel="canonical" href="https://maktabah-maftoohah.github.io/najm-al-muhtadi/">
 
   <!-- Multilingual Alternates -->
@@ -14,20 +14,28 @@
   <link rel="alternate" hreflang="x-default" href="https://maktabah-maftoohah.github.io/najm-al-muhtadi/">
 
   <!-- Open Graph & Social Cards -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi">
-  <meta property="og:title" content="Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi">
-  <meta property="og:description" content="Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي) — Zero-Build Digital Islamic Heritage Library.">
+  <meta property="og:type" content="book">
+  <meta property="og:site_name" content="Maktabah Maftoohah">
+  <meta property="og:title" content="Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي)">
+  <meta property="og:description" content="Kitab klasik akidah, takwil, tabaqat ulama Ahlus Sunnah, dan fatwa tanzih oleh Imam Ibn al-Mu'allim al-Qurasyi (w. 725 H) — 2 Jilid, 16 Bab, 1,092 Halaman Digital.">
   <meta property="og:url" content="https://maktabah-maftoohah.github.io/najm-al-muhtadi/">
+  <meta property="og:image" content="https://maktabah-maftoohah.github.io/najm-al-muhtadi/icon.svg">
 
   <!-- Structured Data JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Book",
-    "name": "Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi",
+    "name": "Najm al-Muhtadi wa Rajm al-Mu'tadi",
+    "alternateName": "نجم المهتدي ورجم المعتدي",
     "url": "https://maktabah-maftoohah.github.io/najm-al-muhtadi/",
     "inLanguage": ["ar", "ms", "en"],
+    "numberOfPages": 1092,
+    "author": {
+      "@type": "Person",
+      "name": "Imam Fakhruddin Abu 'Abdillah Muhammad ibn Muhammad Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i",
+      "alternateName": "فخر الدين ابن المعلم القرشي الدمشقي الشافعي"
+    },
     "publisher": {
       "@type": "Organization",
       "name": "Maktabah Maftoohah",
@@ -41,37 +49,112 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/main.css?v=1">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
   <meta name="theme-color" content="#064e3b">
 </head>
 <body>
   <header class="app-header">
     <div class="header-container">
-      <div class="brand-group">
-        <h1 class="app-title">Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi</h1>
-        <p class="app-title-ar" dir="rtl">نجم المهتدي ورجم المعتدي</p>
-      </div>
+      <a href="https://maktabah-maftoohah.github.io/" class="brand-link" title="Ke Portal Maktabah Maftoohah">
+        <img src="./icon.svg" alt="Najm al-Muhtadi Logo" class="brand-logo">
+        <div class="brand-group">
+          <h1 class="app-title">Najm al-Muhtadi</h1>
+          <p class="app-title-ar" dir="rtl">نجم المهتدي ورجم المعتدي</p>
+        </div>
+      </a>
       <div class="header-actions">
-        <button id="themeToggle" class="btn-icon" title="Tukar Tema">🌙</button>
-        <button id="langToggle" class="btn-pill" title="Tukar Bahasa">MY / EN</button>
+        <button id="quickHal551Btn" class="btn-accent" title="Terus ke Bab 15 — Rujukan Hal. 551 (Jil. 2 Hlm. 429)">★ Hal. 551</button>
+        <button id="themeToggle" class="btn-icon" title="Tukar Tema (Gelap / Terang)" aria-label="Tukar Tema">🌙</button>
+        <button id="langToggle" class="btn-pill" title="Tukar Bahasa Paparan">MS</button>
       </div>
     </div>
   </header>
 
   <main class="app-main">
+    <!-- Hero Section -->
     <section class="hero-section">
-      <p class="hero-desc">Maktabah Maftoohah — Perpustakaan Digital Terbuka</p>
+      <h2 id="heroHeading" class="hero-heading">Najm al-Muhtadi wa Rajm al-Mu'tadi</h2>
+      <h3 class="hero-heading-ar" dir="rtl">نجم المهتدي ورجم المعتدي</h3>
+      <p id="heroMeta" class="hero-meta">
+        Karya Agung Ilmu Akidah, Takwil, Tabaqat Ulama Ahlus Sunnah, dan Fatwa Tanzih (2 Jilid · 16 Bab · 1,092 Halaman).<br>
+        Karangan <strong>Al-Imam Fakhruddin Ibn al-Mu'allim al-Qurasyi al-Dimasyqi al-Syafi'i</strong> (660–725 H / 1262–1325 M).
+      </p>
+      <div class="meta-badges" id="heroBadges">
+        <span class="badge-tag">2 Jilid Lengkap</span>
+        <span class="badge-tag">Mukadimah + 16 Bab</span>
+        <span class="badge-tag">1,092 Halaman Digital</span>
+        <span class="badge-tag">Akidah &amp; Ilmu Kalam</span>
+        <span class="badge-tag">Sifar-Bina · Luar Talian (PWA)</span>
+      </div>
     </section>
-    <section id="contentView" class="content-container">
-      <p class="loading-state">Memuatkan kandungan...</p>
+
+    <!-- Controls Bar -->
+    <div class="controls-bar">
+      <!-- Search Bar -->
+      <div class="search-row">
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Cari tajuk bab, ulama, atau teks Arab (tanpa baris)..."
+            autocomplete="off"
+          >
+          <button id="searchClear" class="search-clear" style="display:none;" title="Padam Carian">&times;</button>
+        </div>
+        <button id="deepSearchBtn" class="btn-primary" title="Cari merentasi keseluruhan 1,092 halaman dalam 17 fail bab">
+          🔎 Carian Penuh Kitab
+        </button>
+      </div>
+
+      <!-- Navigation Tabs & Font Controls -->
+      <div class="tabs-bar">
+        <div class="view-toggles">
+          <button id="viewFeaturedBtn" class="btn-pill active">★ Petikan Terpilih</button>
+          <button id="viewChaptersBtn" class="btn-pill">📚 Katalog 16 Bab</button>
+          <button id="viewReaderBtn" class="btn-pill">📜 Pembaca Penuh</button>
+        </div>
+
+        <div class="font-controls">
+          <span id="fontLabel">Saiz Arab:</span>
+          <button id="fontDecBtn" class="btn-icon" title="Kecilkan Saiz Teks Arab">A-</button>
+          <button id="fontResetBtn" class="btn-icon" title="Set Semula Saiz">A</button>
+          <button id="fontIncBtn" class="btn-icon" title="Besarkan Saiz Teks Arab">A+</button>
+        </div>
+      </div>
+
+      <!-- Volume Filter & Quick Chapter Strip -->
+      <nav id="chapterStrip" class="chapter-strip" aria-label="Navigasi Bab">
+        <!-- Rendered by app.js -->
+      </nav>
+    </div>
+
+    <!-- Main Dynamic Content -->
+    <section id="contentView" class="content-container" aria-live="polite">
+      <p class="loading-state">Memuatkan kandungan kitab Najm al-Muhtadi wa Rajm al-Mu'tadi...</p>
     </section>
+
+    <!-- Provenance & Scholarly Integrity Card -->
+    <aside id="provenanceCard" class="provenance-card">
+      <!-- Rendered by app.js -->
+    </aside>
   </main>
 
   <footer class="app-footer">
-    <p>Maktabah Maftoohah — Zero-Build Open Islamic Heritage</p>
+    <nav class="footer-nav">
+      <a href="https://maktabah-maftoohah.github.io/" class="footer-link">Portal Utama</a>
+      <a href="https://maktabah-maftoohah.github.io/al-quran/" class="footer-link">Al-Quran</a>
+      <a href="https://maktabah-maftoohah.github.io/sahih-al-bukhari/" class="footer-link">Sahih al-Bukhari</a>
+      <a href="https://maktabah-maftoohah.github.io/sahih-muslim/" class="footer-link">Sahih Muslim</a>
+      <a href="https://maktabah-maftoohah.github.io/musnad-al-shafii/" class="footer-link">Musnad al-Syafi'i</a>
+      <a href="https://maktabah-maftoohah.github.io/al-durar-al-saniyyah/" class="footer-link">Al-Durar al-Saniyyah</a>
+    </nav>
+    <p>Maktabah Maftoohah (المكتبة المفتوحة) — Inisiatif Pemeliharaan Khazanah Warisan Islam Terbuka &amp; Sifar-Bina.</p>
   </footer>
 
-  <script type="module" src="./js/app.js"></script>
+  <script type="module" src="./js/app.js?v=1"></script>
 </body>
 </html>

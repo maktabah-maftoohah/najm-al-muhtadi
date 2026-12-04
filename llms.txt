@@ -1,0 +1,31 @@
+# Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي)
+> Author: Imam Fakhruddin Abu 'Abdillah Muhammad ibn Muhammad Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i (660–725 H (1262–1325 M))
+> Edition: Dar al-Taqwa, Damascus (1st Ed., 1440 AH / 2019 CE, 2 Volumes, ed. Bilal Muhammad Hatim al-Saqqa)
+> Digitized Scope: 2 Volumes, 16 Chapters + Introduction, 1092 Pages.
+
+## Key Citation
+- [Hal. 551 / Bab 15 (Vol. 2, p. 429) — Imam al-Shafi'i via Qadi al-Husayn](https://maktabah-maftoohah.github.io/najm-al-muhtadi/hal-551/)
+
+## Chapters
+- [Mukadimah, Khutbah Kitab & Manhaj Pengarang (مقدمة الكتاب وخطبته ومنهج المؤلف)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/0/): 91 pages
+- [Bab 1: Dalil-dalil Naqli yang Mengukuhkan Takwil (الباب الأول: فيما يؤيد التأويل من جهة النقل)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/1/): 34 pages
+- [Bab 2: Dalil-dalil Aqli yang Mengukuhkan Takwil & Ilmu Kalam (الباب الثاني: فيما يؤيد التأويل من جهة العقل)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/2/): 37 pages
+- [Bab 3: Para Sahabat Nabi ﷺ yang Mengamalkan Takwil & Tanzih (الباب الثالث: فيمن قال بالتأويل من الصحابة والتابعين)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/3/): 32 pages
+- [Bab 4: Generasi Tabi'in dalam Takwil dan Pengukuhan Akidah (الباب الرابع: فيمن قال بالتأويل من التابعين وتابعيهم)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/4/): 13 pages
+- [Bab 5: Generasi Kedua Tabi'in & Para Imam Muktabar (الباب الخامس: في الطبقة الثانية من التابعين وتابعيهم والأئمة الأعلام)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/5/): 30 pages
+- [Bab 6: Tokoh Salihin & Ahli Tasawuf yang Seiring dengan Akidah Tanzih (الباب السادس: فيمن وافق كلامه في المعارف كلام الأشعري من الصلحاء والأولياء)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/6/): 22 pages
+- [Bab 7: Keutamaan & Jasa Imam Abu al-Hasan al-Asy'ari (الباب السابع: في فضل أبي الحسن الأشعري رحمه الله)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/7/): 36 pages
+- [Bab 8: Tabaqat Ulama Asya'irah yang Direkodkan oleh Ibn 'Asakir (الباب الثامن: في ذكر أتباعه ممن ذكرهم الحافظ ابن عساكر)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/8/): 110 pages
+- [Bab 9: Tambahan Biografi Ulama Besar Selepas Ibn 'Asakir (الباب التاسع: في ذكر جماعة لم يذكرهم الحافظ ابن عساكر)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/9/): 268 pages
+- [Bab 10: Ulama Sezaman Pengarang yang Mendukung Akidah Ahlus Sunnah (الباب العاشر: في ذكر العلماء المعاصرين المؤيدين للحق الناصرين)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/10/): 188 pages
+- [Bab 11: Kritikan Sanad & Jarh terhadap Riwayat-riwayat Mungkar dalam Akidah (الباب الحادي عشر: في الطعن على رواة أحاديث مناكير وتجريح رجالهم بشهادة العلماء المشاهير)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/11/): 46 pages
+- [Bab 12: Jawapan terhadap Persoalan Kalamullah & Istiwa' Mengikut Ahlus Sunnah (الباب الثاني عشر: جواب السائل على مذهب أهل الحق)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/12/): 34 pages
+- [Bab 13: Panduan Takwil bagi Lafaz-lafaz Mutasyabihat (الباب الثالث عشر: الإشارة إلى تأويل الظواهر الموهمة)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/13/): 21 pages
+- [Bab 14: Analisis Kesan Akidah Terhadap Empat Fatwa & Pembahagian Musyabbihah (الباب الرابع عشر: ما يؤدي إليه مذهبهم في الفتاوى الأربع التي أفتوا فيها)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/14/): 16 pages
+- [Bab 15: Himpunan Fatwa Para Ulama Terdahulu hingga Zaman Pengarang (الباب الخامس عشر: فتيا العلماء ممن تقدم إلى زماننا فيهم)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/15/): 49 pages
+- [Bab 16: Peringatan, Sejarah Peristiwa & Dokumen Rasmi Pengisytiharan (6 Fasal) (الباب السادس عشر: في التحذير من فئتهم والإنكار على من سلك طريقهم — وفيه ستة فصول)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/16/): 65 pages
+
+## Machine Endpoints
+- Collection Metadata: https://maktabah-maftoohah.github.io/najm-al-muhtadi/data/collection.json
+- Search Index: https://maktabah-maftoohah.github.io/najm-al-muhtadi/data/search-index.json
+- Sitemap: https://maktabah-maftoohah.github.io/najm-al-muhtadi/sitemap.xml
