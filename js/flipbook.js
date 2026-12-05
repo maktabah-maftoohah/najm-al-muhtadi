@@ -90,7 +90,7 @@ class FlipbookApp {
     this.collection = null;
     this.chapterCache = new Map();
 
-    // Current position
+    this.edition = 'print';
     this.volume = 2;
     this.leaf = 429; // defaults to Vol. 2, p. 430 (hal. 551) when no params given
     this.targetVol = 2;
@@ -105,6 +105,7 @@ class FlipbookApp {
     this.fbPageIndicator = document.getElementById('fbPageIndicator');
     this.fbVol1Btn = document.getElementById('fbVol1Btn');
     this.fbVol2Btn = document.getElementById('fbVol2Btn');
+    this.fbEditionSelect = document.getElementById('fbEditionSelect');
     this.fbChapterSelect = document.getElementById('fbChapterSelect');
     this.fbJumpInput = document.getElementById('fbJumpInput');
     this.fbJumpBtn = document.getElementById('fbJumpBtn');
@@ -147,9 +148,25 @@ class FlipbookApp {
     return STRINGS[this.lang]?.[key] || STRINGS.ms[key] || key;
   }
 
+  activeEditionConfig() {
+    const eds = this.manifest?.editions;
+    if (Array.isArray(eds) && eds.length > 0) {
+      return eds.find(e => e.id === this.edition) || eds[0];
+    }
+    return null;
+  }
+
   maxLeaf(vol = this.volume) {
-    const info = this.manifest?.volumes?.[String(vol)];
+    const ed = this.activeEditionConfig();
+    const info = ed?.volumes?.[String(vol)] || this.manifest?.volumes?.[String(vol)];
     return info ? info.total_leaves - 1 : (vol === 1 ? 639 : 671);
+  }
+
+  leafImageUrl(vol, leaf) {
+    const ed = this.activeEditionConfig();
+    const volDir = ed?.volumes?.[String(vol)]?.dir;
+    if (volDir) return `${volDir}/${String(leaf).padStart(4, '0')}.webp`;
+    return scanUrls(vol, leaf).image;
   }
 
   async init() {
@@ -163,6 +180,16 @@ class FlipbookApp {
     ]);
     if (manResp && manResp.ok) {
       this.manifest = await manResp.json();
+      const eds = this.manifest?.editions || [];
+      if (this.fbEditionSelect && eds.length > 1) {
+        this.fbEditionSelect.hidden = false;
+        this.fbEditionSelect.innerHTML = eds.map(ed => `<option value="${escapeHtml(ed.id)}">${escapeHtml(ed[`label_${this.lang}`] || ed.label_ms)}</option>`).join('');
+        this.fbEditionSelect.value = this.edition;
+        this.fbEditionSelect.addEventListener('change', (e) => {
+          this.edition = e.target.value;
+          this.renderSpread();
+        });
+      }
     }
     this.collection = await colResp.json();
 
@@ -405,7 +432,7 @@ class FlipbookApp {
       const lf = centerLeaf + offset;
       if (lf >= 0 && lf <= max) {
         const img = new Image();
-        img.src = scanUrls(vol, lf).image;
+        img.src = this.leafImageUrl(vol, lf);
       }
     }
   }
@@ -441,7 +468,7 @@ class FlipbookApp {
     }
 
     // Right page
-    this.fbImgRight.src = scanUrls(this.volume, rightLeaf).image;
+    this.fbImgRight.src = this.leafImageUrl(this.volume, rightLeaf);
     this.fbCapRight.textContent = this.formatPageLabel(this.volume, rightLeaf);
     const isRightTarget = this.volume === this.targetVol && rightLeaf === this.targetLeaf;
     this.fbPageRight.classList.toggle('is-target', isRightTarget);
@@ -449,7 +476,7 @@ class FlipbookApp {
 
     // Left page
     if (leftLeaf !== null && !this.fbPageLeft.hidden) {
-      this.fbImgLeft.src = scanUrls(this.volume, leftLeaf).image;
+      this.fbImgLeft.src = this.leafImageUrl(this.volume, leftLeaf);
       this.fbCapLeft.textContent = this.formatPageLabel(this.volume, leftLeaf);
       const isLeftTarget = this.volume === this.targetVol && leftLeaf === this.targetLeaf;
       this.fbPageLeft.classList.toggle('is-target', isLeftTarget);
@@ -506,10 +533,15 @@ class FlipbookApp {
     }
     const pObj = (chData.pages || []).find(p => p.volume === this.volume && p.leaf === this.leaf);
     const chTitle = this.lang === 'ar' ? chData.title_ar : (this.lang === 'en' ? chData.title_en : chData.title_ms);
+    const qRefs = Array.isArray(pObj?.quran_refs) ? pObj.quran_refs : [];
+    const refsHtml = qRefs.length > 0
+      ? `<div style="display:flex;flex-wrap:wrap;gap:0.35rem;margin-top:0.25rem;">${qRefs.map(r => `<a class="fb-btn" style="text-decoration:none;" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(`${r.surah_name} (${r.identifier})`)} ↗</a>`).join('')}</div>`
+      : '';
 
     this.fbEvidenceBody.innerHTML = `
       <div style="font-weight:700;">${escapeHtml(chTitle)} — ${escapeHtml(this.formatPageLabel(this.volume, this.leaf))}</div>
-      <div class="fb-ev-arabic" lang="ar" dir="rtl">${escapeHtml(pObj?.text || this.t('noChapterText'))}</div>
+      <div class="fb-ev-arabic" lang="ar" dir="rtl">${escapeHtml(pObj?.matn || pObj?.text || this.t('noChapterText'))}</div>
+      ${refsHtml}
     `;
   }
 

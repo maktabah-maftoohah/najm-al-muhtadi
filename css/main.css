@@ -1244,3 +1244,63 @@ mark {
     border-top: 1px solid var(--border);
   }
 }
+
+/* Tahqiq Footnotes & Quran Cross-References */
+.page-footnotes {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--border);
+  font-family: var(--font-arabic);
+  font-size: 1.08rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.page-footnotes-label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.35rem;
+}
+
+.page-footnote-line {
+  margin-bottom: 0.25rem;
+}
+
+.page-crossrefs {
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.crossref-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.crossref-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--primary-subtle);
+  color: var(--primary);
+  border: 1px solid var(--badge-border);
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--radius-full);
+}
+
+.crossref-link:hover {
+  background: var(--primary);
+  color: #ffffff;
+}

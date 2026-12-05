@@ -90,6 +90,19 @@ def main():
         "format": "webp",
         "width": args.width,
         "quality": args.quality,
+        "default_edition": "print",
+        "editions": [
+            {
+                "id": "print",
+                "label_ms": "Edisi Cetak (Dar al-Taqwa 2019)",
+                "label_en": "Print Edition (Dar al-Taqwa 2019)",
+                "label_ar": "الطبعة المطبوعة (دار التقوى ٢٠١٩)",
+                "volumes": {
+                    "1": v1_info,
+                    "2": v2_info,
+                },
+            }
+        ],
         "volumes": {
             "1": v1_info,
             "2": v2_info,

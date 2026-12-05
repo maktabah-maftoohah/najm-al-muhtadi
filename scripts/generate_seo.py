@@ -140,6 +140,7 @@ def main():
   <meta property="og:title" content="{html.escape(hal551['title_ms'])}">
   <meta property="og:description" content="{html.escape(hal551['provenance_note_ms'])}">
   <meta property="og:url" content="{hal_loc}">
+  <meta property="og:image" content="{BASE_URL}/assets/og-cover.png">
   <script type="application/ld+json">
 {json.dumps(hal_ld, ensure_ascii=False, indent=2)}
   </script>
@@ -227,6 +228,7 @@ def main():
   <meta property="og:title" content="{html.escape(page_title)}">
   <meta property="og:description" content="{html.escape(ch['summary_ms'])}">
   <meta property="og:url" content="{ch_loc}">
+  <meta property="og:image" content="{BASE_URL}/assets/og-cover.png">
   <script type="application/ld+json">
 {json.dumps(ch_ld, ensure_ascii=False, indent=2)}
   </script>
@@ -268,6 +270,8 @@ def main():
         "## Machine Endpoints",
         f"- Collection Metadata: {BASE_URL}/data/collection.json",
         f"- Search Index: {BASE_URL}/data/search-index.json",
+        f"- Cross-References: {BASE_URL}/data/crossref.json",
+        f"- Flipbook Manifest: {BASE_URL}/data/flipbook-manifest.json",
         f"- Sitemap: {BASE_URL}/sitemap.xml",
     ])
     (ROOT / "llms.txt").write_text("\n".join(llms_lines) + "\n", encoding="utf-8", newline="\n")

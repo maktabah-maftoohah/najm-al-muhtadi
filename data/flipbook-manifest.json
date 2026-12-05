@@ -3,6 +3,29 @@
   "format": "webp",
   "width": 880,
   "quality": 72,
+  "default_edition": "print",
+  "editions": [
+    {
+      "id": "print",
+      "label_ms": "Edisi Cetak (Dar al-Taqwa 2019)",
+      "label_en": "Print Edition (Dar al-Taqwa 2019)",
+      "label_ar": "الطبعة المطبوعة (دار التقوى ٢٠١٩)",
+      "volumes": {
+        "1": {
+          "volume": 1,
+          "total_leaves": 640,
+          "dir": "./pages/v1",
+          "total_mb": 38.59
+        },
+        "2": {
+          "volume": 2,
+          "total_leaves": 672,
+          "dir": "./pages/v2",
+          "total_mb": 42.84
+        }
+      }
+    }
+  ],
   "volumes": {
     "1": {
       "volume": 1,

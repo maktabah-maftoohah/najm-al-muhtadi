@@ -23,6 +23,8 @@ import os
 import re
 from pathlib import Path
 
+from text_enrichment import build_crossref_payload, extract_quran_refs, split_matn_footnotes
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 CHAPTERS_DIR = DATA_DIR / "chapters"
@@ -437,6 +439,8 @@ def build_pages_from_existing(chapter_num: int) -> list[dict]:
         # Verified directly on Dar al-Taqwa (2019) scans: printed_page = leaf + 1 in both volumes.
         printed_page = leaf + 1
         page_type, ocr_status = classify_ocr_page(text)
+        matn, footnotes = split_matn_footnotes(text)
+        quran_refs = extract_quran_refs(text)
         pages.append({
             "volume": vol,
             "page": printed_page,
@@ -444,6 +448,9 @@ def build_pages_from_existing(chapter_num: int) -> list[dict]:
             "page_type": page_type,
             "ocr_status": ocr_status,
             "text": text,
+            "matn": matn,
+            "footnotes": footnotes,
+            "quran_refs": quran_refs,
         })
     return pages
 
@@ -460,6 +467,8 @@ def build_pages_from_archive(ch: dict, vol_data: dict) -> list[dict]:
                 continue
             printed_page = leaf + 1
             page_type, ocr_status = classify_ocr_page(cleaned)
+            matn, footnotes = split_matn_footnotes(cleaned)
+            quran_refs = extract_quran_refs(cleaned)
             pages.append({
                 "volume": vol,
                 "page": printed_page,
@@ -467,6 +476,9 @@ def build_pages_from_archive(ch: dict, vol_data: dict) -> list[dict]:
                 "page_type": page_type,
                 "ocr_status": ocr_status,
                 "text": cleaned,
+                "matn": matn,
+                "footnotes": footnotes,
+                "quran_refs": quran_refs,
             })
     return pages
 
@@ -496,6 +508,7 @@ def main():
 
     chapter_summaries = []
     search_index = []
+    all_chapter_pages = []
     total_pages = 0
     total_text_pages = 0
     total_divider_pages = 0
@@ -510,6 +523,7 @@ def main():
 
         vols_present = []
         for p in pages:
+            all_chapter_pages.append((num, p))
             if p["volume"] not in vols_present:
                 vols_present.append(p["volume"])
             total_chars += len(p["text"])
@@ -669,10 +683,14 @@ def main():
     with open(DATA_DIR / "search-index.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump({"collection": "najm-al-muhtadi", "chapters": search_index}, f, ensure_ascii=False, indent=2)
 
+    crossref_payload = build_crossref_payload(all_chapter_pages, enriched_featured)
+    with open(DATA_DIR / "crossref.json", "w", encoding="utf-8", newline="\n") as f:
+        json.dump(crossref_payload, f, ensure_ascii=False, indent=2)
+
     print(
         f"\n[DONE] Built najm-al-muhtadi dataset: {len(chapter_summaries)} chapters, "
         f"{total_pages} digitized pages ({total_text_pages} text, {total_divider_pages} title/divider), "
-        f"{total_chars:,} chars."
+        f"{len(crossref_payload['links'])} Quran cross-refs, {total_chars:,} chars."
     )
 
 

@@ -10,7 +10,7 @@ Pemapar flipbook dua halaman (**Right-to-Left / RTL**) bagi kitab *Najm al-Muhta
 - [`css/flipbook.css`](../css/flipbook.css) — Penggayaan tema gelap/terang, animasi pusingan 3D (`rotateY`), bingkai sasaran (`.is-target`), dan paparan responsif mudah alih.
 - [`js/flipbook.js`](../js/flipbook.js) — Logik penghuraian URL, penyusunan pasangan halaman RTL, pramuatan imej bersebelahan, zum, kawalan papan kekunci/sentuhan, dan laci bukti.
 - [`js/search-utils.js`](../js/search-utils.js) — Fungsi `scanUrls(volume, leaf)` dan `findChapterForPage(chapters, volume, page)`.
-- [`data/flipbook-manifest.json`](../data/flipbook-manifest.json) — Manifes bilangan daun (`640` untuk Jilid 1, `672` untuk Jilid 2) dan konfigurasi WebP.
+- [`data/flipbook-manifest.json`](../data/flipbook-manifest.json) — Manifes bilangan daun (`640` untuk Jilid 1, `672` untuk Jilid 2), konfigurasi WebP, dan senarai `editions` (menyokong penukaran edisi cetak/manuskrip apabila lebih daripada satu edisi tersedia).
 - `pages/v1/0000.webp`–`0639.webp` & `pages/v2/0000.webp`–`0671.webp` — 1,312 imej halaman WebP mampat (`880px`, ~81.4 MB keseluruhan).
 - [`scripts/convert_pdfs_to_webp.py`](../scripts/convert_pdfs_to_webp.py) — Skrip penjanaan imej WebP daripada PDF tempatan (`pdf/nmrm1.pdf`, `pdf/nmrm2.pdf`).
 

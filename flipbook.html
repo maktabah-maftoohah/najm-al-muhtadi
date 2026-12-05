@@ -6,14 +6,13 @@
   <title>Flipbook Bukti Digital — Najm al-Muhtadi wa Rajm al-Mu'tadi | Maktabah Maftoohah</title>
   <meta name="description" content="Pemapar flipbook dua halaman (RTL) bagi kitab Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي) dengan pautan terus ke halaman rujukan tepat.">
   <link rel="canonical" href="https://maktabah-maftoohah.github.io/najm-al-muhtadi/flipbook.html">
+  <meta property="og:image" content="https://maktabah-maftoohah.github.io/najm-al-muhtadi/assets/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
   <link rel="manifest" href="./manifest.webmanifest">
   <meta name="theme-color" content="#064e3b">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+  <link rel="stylesheet" href="./css/fonts.css?v=1">
   <link rel="stylesheet" href="./css/flipbook.css?v=1">
 </head>
 <body>
@@ -35,6 +34,8 @@
         <button type="button" class="fb-btn fb-vol-btn" data-vol="1" id="fbVol1Btn">Jil. 1</button>
         <button type="button" class="fb-btn fb-vol-btn active" data-vol="2" id="fbVol2Btn">Jil. 2</button>
       </div>
+
+      <select id="fbEditionSelect" class="fb-select" aria-label="Edisi" hidden></select>
 
       <select id="fbChapterSelect" class="fb-select" aria-label="Pilih Bab"></select>
 

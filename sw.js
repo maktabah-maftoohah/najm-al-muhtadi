@@ -1,19 +1,29 @@
-const CACHE_NAME = 'najm-muhtadi-v3';
+const CACHE_NAME = 'najm-muhtadi-v4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './flipbook.html',
   './404.html',
-  './css/main.css?v=2',
+  './css/fonts.css?v=1',
+  './css/main.css?v=3',
   './css/flipbook.css?v=1',
+  './fonts/amiri-arabic-400.woff2',
+  './fonts/amiri-arabic-700.woff2',
+  './fonts/amiri-latin-400.woff2',
+  './fonts/inter-latin-400.woff2',
+  './fonts/inter-latin-600.woff2',
+  './fonts/inter-latin-700.woff2',
   './js/app.js?v=2',
   './js/flipbook.js?v=1',
   './js/search-utils.js',
   './data/collection.json',
   './data/search-index.json',
   './data/flipbook-manifest.json',
+  './data/crossref.json',
   './manifest.webmanifest',
-  './icon.svg'
+  './icon.svg',
+  './assets/icon-192.png',
+  './assets/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -35,7 +45,6 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  // Only cache same-origin assets; let external scan images (iiif.archive.org / archive.org) go direct
   if (url.origin !== self.location.origin) return;
 
   // Stale-while-revalidate: serve cached response immediately if present, and refresh cache in background

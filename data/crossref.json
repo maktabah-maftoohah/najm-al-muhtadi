@@ -1,0 +1,1176 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-05T11:25:11Z",
+  "links": [
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p73",
+        "title": "Najm al-Muhtadi (Ch. 0, Vol. 1, p. 73)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "6:4",
+        "title": "Surah Al-An'aam (6:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p73",
+        "title": "Najm al-Muhtadi (Ch. 0, Vol. 1, p. 73)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "29:45",
+        "title": "Surah Al-Ankaboot (29:45)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p80",
+        "title": "Najm al-Muhtadi (Ch. 0, Vol. 1, p. 80)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "26:154",
+        "title": "Surah Ash-Shu'araa (26:154)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p81",
+        "title": "Najm al-Muhtadi (Ch. 0, Vol. 1, p. 81)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "16:44",
+        "title": "Surah An-Nahl (16:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p154",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 154)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "21:7",
+        "title": "Surah Al-Anbiyaa (21:7)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p155",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 155)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "43:44",
+        "title": "Surah Az-Zukhruf (43:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p156",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 156)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "67:17",
+        "title": "Surah Al-Mulk (67:17)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p158",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 158)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:14",
+        "title": "Surah Al-Maaida (5:14)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p159",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 159)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "17:41",
+        "title": "Surah Al-Israa (17:41)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p164",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 164)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "54:44",
+        "title": "Surah Al-Qamar (54:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p175",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 175)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "15:84",
+        "title": "Surah Al-Hijr (15:84)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p175",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 175)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "17:78",
+        "title": "Surah Al-Israa (17:78)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p175",
+        "title": "Najm al-Muhtadi (Ch. 1, Vol. 1, p. 175)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:14",
+        "title": "Surah Al-Maaida (5:14)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p186",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 186)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "51:18",
+        "title": "Surah Adh-Dhaariyat (51:18)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p189",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 189)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "22:47",
+        "title": "Surah Al-Hajj (22:47)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p189",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 189)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "7:179",
+        "title": "Surah Al-A'raaf (7:179)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p189",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 189)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "7:188",
+        "title": "Surah Al-A'raaf (7:188)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p193",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 193)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "3:9",
+        "title": "Surah Aal-i-Imraan (3:9)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p198",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 198)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "51:3",
+        "title": "Surah Adh-Dhaariyat (51:3)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p198",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 198)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "17:79",
+        "title": "Surah Al-Israa (17:79)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p199",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 199)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:14",
+        "title": "Surah Al-Maaida (5:14)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p213",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 213)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "68:45",
+        "title": "Surah Al-Qalam (68:45)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p214",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 214)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "38:5",
+        "title": "Surah Saad (38:5)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p215",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 215)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "25:57",
+        "title": "Surah Al-Furqaan (25:57)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p215",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 215)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:14",
+        "title": "Surah Al-Maaida (5:14)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p215",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 215)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "39:1",
+        "title": "Surah Az-Zumar (39:1)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p216",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 216)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "2:94",
+        "title": "Surah Al-Baqara (2:94)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p217",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 217)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "28:48",
+        "title": "Surah Al-Qasas (28:48)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p218",
+        "title": "Najm al-Muhtadi (Ch. 2, Vol. 1, p. 218)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "55:7",
+        "title": "Surah Ar-Rahmaan (55:7)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p220",
+        "title": "Najm al-Muhtadi (Ch. 3, Vol. 1, p. 220)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:54",
+        "title": "Surah Al-Maaida (5:54)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p236",
+        "title": "Najm al-Muhtadi (Ch. 3, Vol. 1, p. 236)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "2:106",
+        "title": "Surah Al-Baqara (2:106)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p239",
+        "title": "Najm al-Muhtadi (Ch. 3, Vol. 1, p. 239)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "53:17",
+        "title": "Surah An-Najm (53:17)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p239",
+        "title": "Najm al-Muhtadi (Ch. 3, Vol. 1, p. 239)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "81:7",
+        "title": "Surah At-Takwir (81:7)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p331",
+        "title": "Najm al-Muhtadi (Ch. 7, Vol. 1, p. 331)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:4",
+        "title": "Surah Al-Maaida (5:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p339",
+        "title": "Najm al-Muhtadi (Ch. 7, Vol. 1, p. 339)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:4",
+        "title": "Surah Al-Maaida (5:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p342",
+        "title": "Najm al-Muhtadi (Ch. 7, Vol. 1, p. 342)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:4",
+        "title": "Surah Al-Maaida (5:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p394",
+        "title": "Najm al-Muhtadi (Ch. 8, Vol. 1, p. 394)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "21:77",
+        "title": "Surah Al-Anbiyaa (21:77)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p551",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 1, p. 551)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "37:49",
+        "title": "Surah As-Saaffaat (37:49)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v1:p584",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 1, p. 584)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "7:185",
+        "title": "Surah Al-A'raaf (7:185)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p71",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 2, p. 71)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "3:141",
+        "title": "Surah Aal-i-Imraan (3:141)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p71",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 2, p. 71)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "16:44",
+        "title": "Surah An-Nahl (16:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p73",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 2, p. 73)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "81:19",
+        "title": "Surah At-Takwir (81:19)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p75",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 2, p. 75)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "7:140",
+        "title": "Surah Al-A'raaf (7:140)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p75",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 2, p. 75)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "75:10",
+        "title": "Surah Al-Qiyaama (75:10)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p77",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 2, p. 77)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "8:17",
+        "title": "Surah Al-Anfaal (8:17)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p77",
+        "title": "Najm al-Muhtadi (Ch. 9, Vol. 2, p. 77)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "53:44",
+        "title": "Surah An-Najm (53:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p158",
+        "title": "Najm al-Muhtadi (Ch. 10, Vol. 2, p. 158)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "20:7",
+        "title": "Surah Taa-Haa (20:7)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p245",
+        "title": "Najm al-Muhtadi (Ch. 10, Vol. 2, p. 245)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "85:1",
+        "title": "Surah Al-Burooj (85:1)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p259",
+        "title": "Najm al-Muhtadi (Ch. 10, Vol. 2, p. 259)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "21:19",
+        "title": "Surah Al-Anbiyaa (21:19)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p259",
+        "title": "Najm al-Muhtadi (Ch. 10, Vol. 2, p. 259)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "39:53",
+        "title": "Surah Az-Zumar (39:53)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p263",
+        "title": "Najm al-Muhtadi (Ch. 10, Vol. 2, p. 263)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "66:5",
+        "title": "Surah At-Tahrim (66:5)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p329",
+        "title": "Najm al-Muhtadi (Ch. 11, Vol. 2, p. 329)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "17:74",
+        "title": "Surah Al-Israa (17:74)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p354",
+        "title": "Najm al-Muhtadi (Ch. 12, Vol. 2, p. 354)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "58:4",
+        "title": "Surah Al-Mujaadila (58:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p375",
+        "title": "Najm al-Muhtadi (Ch. 12, Vol. 2, p. 375)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "20:6",
+        "title": "Surah Taa-Haa (20:6)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p391",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 391)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "43:44",
+        "title": "Surah Az-Zukhruf (43:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p393",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 393)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "5:54",
+        "title": "Surah Al-Maaida (5:54)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p395",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 395)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "39:37",
+        "title": "Surah Az-Zumar (39:37)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p396",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 396)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "39:37",
+        "title": "Surah Az-Zumar (39:37)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p398",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 398)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "39:51",
+        "title": "Surah Az-Zumar (39:51)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p399",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 399)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "54:14",
+        "title": "Surah Al-Qamar (54:14)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p400",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 400)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "28:44",
+        "title": "Surah Al-Qasas (28:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p405",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 405)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "3:58",
+        "title": "Surah Aal-i-Imraan (3:58)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p408",
+        "title": "Najm al-Muhtadi (Ch. 13, Vol. 2, p. 408)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "53:4",
+        "title": "Surah An-Najm (53:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p417",
+        "title": "Najm al-Muhtadi (Ch. 14, Vol. 2, p. 417)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "37:158",
+        "title": "Surah As-Saaffaat (37:158)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p450",
+        "title": "Najm al-Muhtadi (Ch. 15, Vol. 2, p. 450)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "67:1",
+        "title": "Surah Al-Mulk (67:1)"
+      },
+      "relation_type": "fiqh_evidence",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p450",
+        "title": "Najm al-Muhtadi (Ch. 15, Vol. 2, p. 450)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "58:4",
+        "title": "Surah Al-Mujaadila (58:4)"
+      },
+      "relation_type": "fiqh_evidence",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p453",
+        "title": "Najm al-Muhtadi (Ch. 15, Vol. 2, p. 453)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "12:17",
+        "title": "Surah Yusuf (12:17)"
+      },
+      "relation_type": "fiqh_evidence",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p457",
+        "title": "Najm al-Muhtadi (Ch. 15, Vol. 2, p. 457)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "59:14",
+        "title": "Surah Al-Hashr (59:14)"
+      },
+      "relation_type": "fiqh_evidence",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p487",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 487)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "11:114",
+        "title": "Surah Hud (11:114)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p489",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 489)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "57:17",
+        "title": "Surah Al-Hadid (57:17)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p504",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 504)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "7:160",
+        "title": "Surah Al-A'raaf (7:160)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p507",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 507)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "2:47",
+        "title": "Surah Al-Baqara (2:47)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p509",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 509)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "15:97",
+        "title": "Surah Al-Hijr (15:97)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p509",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 509)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "6:115",
+        "title": "Surah Al-An'aam (6:115)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p530",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 530)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "57:4",
+        "title": "Surah Al-Hadid (57:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p531",
+        "title": "Najm al-Muhtadi (Ch. 16, Vol. 2, p. 531)"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "37:169",
+        "title": "Surah As-Saaffaat (37:169)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 0.95,
+      "scholarly_source": "Dar al-Taqwa (2019) bracketed Quranic citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p389",
+        "title": "Opening of Chapter 13: Wisdom of Mutashabihat Expressions & Ta'wil"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "16:44",
+        "title": "Surah An-Nahl (16:44)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 1.0,
+      "scholarly_source": "Scan-verified Featured Passage citation"
+    },
+    {
+      "source": {
+        "repo": "najm-al-muhtadi",
+        "identifier": "v2:p389",
+        "title": "Opening of Chapter 13: Wisdom of Mutashabihat Expressions & Ta'wil"
+      },
+      "target": {
+        "repo": "al-quran",
+        "identifier": "14:4",
+        "title": "Surah Ibrahim (14:4)"
+      },
+      "relation_type": "thematic_parallel",
+      "confidence": 1.0,
+      "scholarly_source": "Scan-verified Featured Passage citation"
+    }
+  ]
+}

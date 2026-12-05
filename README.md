@@ -20,7 +20,9 @@
 
 * **Pemapar Imbasan Halaman & Flipbook RTL**: Paparan imbasan WebP berhos kendiri (`pages/v1/`, `pages/v2/`) terus pada setiap halaman dan dalam [`flipbook.html`](flipbook.html) dengan kawalan zum, navigasi halaman, dan mod perbandingan teks. Lihat panduan teknikal lengkap di [`docs/FLIPBOOK.md`](docs/FLIPBOOK.md).
 * **Sifar-Bina (*Zero-Build Vanilla ES6*)**: Berjalan terus pada pelayar moden tanpa kompilasi atau pergantungan luaran.
-* **Luar Talian (*Offline-First PWA*)**: Service Worker (`sw.js`) menggunakan strategi *stale-while-revalidate* agar kemas kini data sampai kepada pengguna.
+* **Luar Talian Penuh (*Offline-First PWA*)**: Fon Arab & Latin (`Amiri`, `Inter` WOFF2) serta ikon PWA/OG PNG dihoskan secara tempatan (`fonts/`, `assets/`) bersama Service Worker (`sw.js`) tanpa bergantung kepada Google Fonts.
+* **Pemisahan Matan, Nota Kaki & Rujukan Silang Al-Quran**: Pemisahan deterministik antara matan dan nota kaki tahqiq serta 78 pautan rujukan silang ayat Al-Quran (`data/crossref.json` -> `al-quran`).
+* **Pengesahan CI Automatik**: Aliran kerja GitHub Pages (`.github/workflows/deploy.yml`) menjalankan `verify_project.py`, `verify_data_integrity.py`, dan ujian unit Node sebelum penerbitan.
 * **Carian Penuh Kitab (Tanpa Baris)**: Carian selari merentasi kesemua 17 fail bab dengan petikan konteks tepat dan sorotan teks Arab berbaris.
 * **Dwi-Bahasa Penuh (`MS / EN / AR`)**: Antara muka penuh Bahasa Melayu, Inggeris, dan Arab (`dir="rtl"`), serta pilihan paparan terjemahan Melayu, Inggeris, atau dwi-bahasa serentak.
 

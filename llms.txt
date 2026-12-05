@@ -28,4 +28,6 @@
 ## Machine Endpoints
 - Collection Metadata: https://maktabah-maftoohah.github.io/najm-al-muhtadi/data/collection.json
 - Search Index: https://maktabah-maftoohah.github.io/najm-al-muhtadi/data/search-index.json
+- Cross-References: https://maktabah-maftoohah.github.io/najm-al-muhtadi/data/crossref.json
+- Flipbook Manifest: https://maktabah-maftoohah.github.io/najm-al-muhtadi/data/flipbook-manifest.json
 - Sitemap: https://maktabah-maftoohah.github.io/najm-al-muhtadi/sitemap.xml

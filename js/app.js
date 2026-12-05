@@ -101,6 +101,8 @@ const UI_STRINGS = {
     scanError: 'Tidak dapat memuatkan imbasan halaman.',
     scanCompareBtn: 'Banding Teks',
     scanOcrHeader: 'Teks Halaman',
+    footnotesLabel: 'Nota Kaki Tahqiq:',
+    quranRefsLabel: 'Rujukan Al-Quran:',
     footerPortal: 'Portal Utama',
     footerTagline: 'Maktabah Maftoohah (المكتبة المفتوحة) — Inisiatif Pemeliharaan Khazanah Warisan Islam Terbuka & Sifar-Bina.'
   },
@@ -182,6 +184,8 @@ const UI_STRINGS = {
     scanError: 'Could not load the page scan image.',
     scanCompareBtn: 'Compare Text',
     scanOcrHeader: 'Page Text',
+    footnotesLabel: 'Editor Footnotes:',
+    quranRefsLabel: 'Quran References:',
     footerPortal: 'Main Portal',
     footerTagline: 'Maktabah Maftoohah (المكتبة المفتوحة) — Open-Heritage, Zero-Build Islamic Digital Library Initiative.'
   },
@@ -263,6 +267,8 @@ const UI_STRINGS = {
     scanError: 'تعذر تحميل صورة الصفحة.',
     scanCompareBtn: 'مقارنة النص',
     scanOcrHeader: 'نص الصفحة',
+    footnotesLabel: 'حواشي المحقق:',
+    quranRefsLabel: 'الشواهد القرآنية:',
     footerPortal: 'البوابة الرئيسية',
     footerTagline: 'المكتبة المفتوحة (Maktabah Maftoohah) — مبادرة مفتوحة لحفظ التراث الإسلامي دون بناء.'
   }
@@ -1257,9 +1263,24 @@ class NajmReader {
             const isHal551 = p.volume === 2 && p.page === 430;
             const isDivider = p.page_type === 'title_or_divider';
             const leaf = p.leaf != null ? p.leaf : Math.max(0, p.page - 1);
-            const formattedText = normQ
-              ? highlightHtml(p.text, this.searchQuery)
-              : escapeHtml(p.text);
+            const matnSource = (p.matn && p.matn.length > 0) ? p.matn : p.text;
+            const formattedMatn = normQ
+              ? highlightHtml(matnSource, this.searchQuery)
+              : escapeHtml(matnSource);
+            const footnotesList = Array.isArray(p.footnotes) ? p.footnotes : [];
+            const footnotesHtml = footnotesList.length > 0 ? `
+              <div class="page-footnotes">
+                <div class="page-footnotes-label">${escapeHtml(this.t('footnotesLabel'))}</div>
+                ${footnotesList.map(fn => `<div class="page-footnote-line" lang="ar" dir="rtl">${normQ ? highlightHtml(fn, this.searchQuery) : escapeHtml(fn)}</div>`).join('')}
+              </div>
+            ` : '';
+            const quranRefs = Array.isArray(p.quran_refs) ? p.quran_refs : [];
+            const crossrefsHtml = quranRefs.length > 0 ? `
+              <div class="page-crossrefs">
+                <span class="crossref-label">${escapeHtml(this.t('quranRefsLabel'))}</span>
+                ${quranRefs.map(r => `<a class="crossref-link" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(`${r.surah_name} (${r.identifier})`)} ↗</a>`).join('')}
+              </div>
+            ` : '';
 
             const bodyHtml = isDivider
               ? `
@@ -1270,11 +1291,11 @@ class NajmReader {
                   </button>
                   <details class="raw-ocr-details">
                     <summary>${escapeHtml(this.t('showRawOcr'))}</summary>
-                    <div class="page-arabic-body" lang="ar" dir="rtl">${formattedText}</div>
+                    <div class="page-arabic-body" lang="ar" dir="rtl">${formattedMatn}</div>
                   </details>
                 </div>
               `
-              : `<div class="page-arabic-body" lang="ar" dir="rtl">${formattedText}</div>`;
+              : `<div class="page-arabic-body" lang="ar" dir="rtl">${formattedMatn}</div>${footnotesHtml}${crossrefsHtml}`;
 
             return `
               <article class="page-card ${isTarget ? 'target-page' : ''}" id="page-v${p.volume}-p${p.page}">

@@ -103,9 +103,22 @@ def test_data():
     assert len(idx.get("chapters", [])) == 17, "search-index.json should index all 17 chapters"
     assert all(c.get("volume_page_spans") for c in idx["chapters"]), "search-index.json chapters missing volume_page_spans"
 
+    # Verify crossref.json against schemas/crossref.schema.json contract
+    xref_path = data_dir / "crossref.json"
+    assert xref_path.exists(), "data/crossref.json missing"
+    xref = json.loads(xref_path.read_text(encoding="utf-8"))
+    assert xref.get("version") and xref.get("generated_at"), "crossref.json missing version or generated_at"
+    links = xref.get("links", [])
+    assert len(links) >= 40, f"Expected >= 40 verified Quran cross-references, got {len(links)}"
+    valid_rels = {"asbabun_nuzul", "quran_citation_in_hadith", "tafsir_narration", "fiqh_evidence", "thematic_parallel"}
+    for lk in links:
+        assert lk["source"]["repo"] == "najm-al-muhtadi" and lk["source"]["identifier"]
+        assert lk["target"]["repo"] == "al-quran" and ":" in lk["target"]["identifier"]
+        assert lk["relation_type"] in valid_rels
+
     print(
         f"Data integrity verification PASSED ({len(chapters)} chapters, {total_pages} digitized pages: "
-        f"{text_pages} text, {divider_pages} title/divider; all 5 featured passages scan-verified)."
+        f"{text_pages} text, {divider_pages} title/divider; {len(links)} Quran cross-refs; all 5 featured passages scan-verified)."
     )
 
 
