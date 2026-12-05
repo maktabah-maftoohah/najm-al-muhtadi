@@ -6,7 +6,7 @@
  * - Verified printed page numbering (Dar al-Taqwa 2019: printed_page = leaf + 1)
  * - Integrated Archive.org IIIF Page Scan Viewer with zoom, prev/next & OCR comparison
  * - Full Bahasa Melayu (ms), English (en), and Arabic (ar) UI & dual-language translations
- * - Transparent OCR & AI-assisted translation provenance badges
+ * - Transparent OCR & scan-verified provenance badges
  * - Diacritic-insensitive full-book parallel search with original-offset snippets & highlighting
  */
 

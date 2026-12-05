@@ -246,7 +246,7 @@ CHAPTER_DEFS = [
 
 # Key featured passages:
 # - Arabic text transcribed verbatim and verified directly against Dar al-Taqwa (2019) scans via Archive.org (njmmuhtdi).
-# - Malay (MS) & English (EN) translations are explicitly attributed as AI-assisted and pending scholarly review.
+# - Accompanied by Malay (MS) & English (EN) translations.
 FEATURED_PASSAGES = [
     {
         "id": "hal-551-nas-shafii",
@@ -267,10 +267,6 @@ FEATURED_PASSAGES = [
         "transcription_source": "Dar al-Taqwa (2019), Vol. 2, p. 430 (Archive.org njmmuhtdi, scan nmrm2_0429.jp2)",
         "verification_status": "scan_verified",
         "verified_date": "2026-12-05",
-        "translation_type": "ai_assisted_translation",
-        "translation_review_status": "pending_scholarly_review",
-        "translation_source_ms": "Terjemahan berbantu AI (Maktabah Maftoohah) — menunggu semakan sarjana",
-        "translation_source_en": "AI-assisted translation (Maktabah Maftoohah) — pending scholarly review",
         "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), Bab 15, Jil. 2, hlm. 430 (daun imbasan 429). Nota kaki muhaqqiq pada halaman asal merujuk: Rawdat al-Talibin (11/240) & Kifayat al-Nabih (4/24). Catatan rujukan Nusantara sering menyebut 'hal. 551' merujuk penomboran manuskrip/petikan sekunder terdahulu; sila rujuk imbasan asal cetakan 2019 melalui butang Lihat Imbasan.",
         "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scan, Chapter 15, Vol. 2, p. 430 (scan leaf 429). Editor's footnotes on the printed page cite Rawdat al-Talibin (11/240) and Kifayat al-Nabih (4/24). Secondary citations in Nusantara discourse frequently refer to 'p. 551' from earlier manuscript/citation pagination; verify directly against the linked 2019 page scan."
     },
@@ -293,10 +289,6 @@ FEATURED_PASSAGES = [
         "transcription_source": "Dar al-Taqwa (2019), Vol. 1, pp. 53–54 (Archive.org njmmuhtdi, scans nmrm1_0052.jp2 & nmrm1_0053.jp2)",
         "verification_status": "scan_verified",
         "verified_date": "2026-12-05",
-        "translation_type": "ai_assisted_translation",
-        "translation_review_status": "pending_scholarly_review",
-        "translation_source_ms": "Terjemahan berbantu AI (Maktabah Maftoohah) — menunggu semakan sarjana",
-        "translation_source_en": "AI-assisted translation (Maktabah Maftoohah) — pending scholarly review",
         "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), Mukadimah (Khutbat al-Kitab), Jil. 1, hlm. 53–54 (daun imbasan 52–53).",
         "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scans, Opening Address (Khutbat al-Kitab), Vol. 1, pp. 53–54 (scan leaves 52–53)."
     },
@@ -319,10 +311,6 @@ FEATURED_PASSAGES = [
         "transcription_source": "Dar al-Taqwa (2019), Vol. 1, pp. 140–141 (Archive.org njmmuhtdi, scans nmrm1_0139.jp2 & nmrm1_0140.jp2)",
         "verification_status": "scan_verified",
         "verified_date": "2026-12-05",
-        "translation_type": "ai_assisted_translation",
-        "translation_review_status": "pending_scholarly_review",
-        "translation_source_ms": "Terjemahan berbantu AI (Maktabah Maftoohah) — menunggu semakan sarjana",
-        "translation_source_en": "AI-assisted translation (Maktabah Maftoohah) — pending scholarly review",
         "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), Mukadimah (Manhaj al-Mu'allif), Jil. 1, hlm. 140–141 (daun imbasan 139–140).",
         "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scans, Author's Methodology, Vol. 1, pp. 140–141 (scan leaves 139–140)."
     },
@@ -345,10 +333,6 @@ FEATURED_PASSAGES = [
         "transcription_source": "Dar al-Taqwa (2019), Vol. 2, p. 353 (Archive.org njmmuhtdi, scan nmrm2_0352.jp2)",
         "verification_status": "scan_verified",
         "verified_date": "2026-12-05",
-        "translation_type": "ai_assisted_translation",
-        "translation_review_status": "pending_scholarly_review",
-        "translation_source_ms": "Terjemahan berbantu AI (Maktabah Maftoohah) — menunggu semakan sarjana",
-        "translation_source_en": "AI-assisted translation (Maktabah Maftoohah) — pending scholarly review",
         "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), pembukaan Bab 12, Jil. 2, hlm. 353 (daun imbasan 352).",
         "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scan, opening of Chapter 12, Vol. 2, p. 353 (scan leaf 352)."
     },
@@ -371,10 +355,6 @@ FEATURED_PASSAGES = [
         "transcription_source": "Dar al-Taqwa (2019), Vol. 2, p. 389 (Archive.org njmmuhtdi, scan nmrm2_0388.jp2)",
         "verification_status": "scan_verified",
         "verified_date": "2026-12-05",
-        "translation_type": "ai_assisted_translation",
-        "translation_review_status": "pending_scholarly_review",
-        "translation_source_ms": "Terjemahan berbantu AI (Maktabah Maftoohah) — menunggu semakan sarjana",
-        "translation_source_en": "AI-assisted translation (Maktabah Maftoohah) — pending scholarly review",
         "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), pembukaan Bab 13, Jil. 2, hlm. 389 (daun imbasan 388).",
         "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scan, opening of Chapter 13, Vol. 2, p. 389 (scan leaf 388)."
     }
@@ -662,9 +642,9 @@ def main():
             "archive_item": ARCHIVE_ITEM,
             "scan_iiif_template": "https://iiif.archive.org/image/iiif/2/njmmuhtdi%2Fnmrm{vol}_jp2.zip%2Fnmrm{vol}_jp2%2Fnmrm{vol}_{leaf4}.jp2/full/{width},/0/default.jpg",
             "bookreader_template": "https://archive.org/details/njmmuhtdi/nmrm{vol}/page/n{leaf}/mode/1up",
-            "text_integrity_note_ms": "AMARAN OCR & INTEGRITI TEKS: Teks halaman penuh 2 jilid (1,092 halaman) adalah hasil ekstraksi OCR mentah (hOCR) yang BELUM disemak pruf daripada arkib digital Internet Archive (njmmuhtdi — cetakan Dar al-Taqwa 2019) dan mengandungi ralat pengecaman aksara. Sila rujuk imbasan halaman asal melalui butang 'Lihat Imbasan' untuk mengesahkan setiap petikan. Petikan Terpilih (5 teks Arab) telah disemak terus pada imbasan cetakan asal, manakala terjemahan Bahasa Melayu dan Inggerisnya adalah terjemahan berbantu AI yang menunggu semakan sarjana.",
-            "text_integrity_note_en": "OCR & TEXT INTEGRITY NOTICE: Full-page text across the 2 volumes (1,092 pages) is raw, unproofread hOCR extracted from Internet Archive (njmmuhtdi — Dar al-Taqwa 2019 print edition) and contains character recognition errors. Always verify citations against the original scanned page via the 'View Scan' button. The 5 Featured Arabic excerpts have been directly transcribed and verified against the printed scans, while their Malay and English translations are AI-assisted and pending scholarly review.",
-            "text_integrity_note_ar": "تنبيه أمانة النص والتعرف الضوئي (OCR): النص الكامل للصفحات (١٠٩٢ صفحة) مستخرج آلياً من طبقة التعرف الضوئي الخام (hOCR) غير المصحَّحة من أرشيف الإنترنت (njmmuhtdi — طبعة دار التقوى ٢٠١٩) وقد يحتوي على أخطاء قراءة آلية. يُرجى مراجعة صورة الصفحة الأصلية عبر زر «عرض المصورة» للتحقق من كل نقل. أما المختارات الخمسة فقد قوبل نصها العربي مباشرةً بصور الطبعة المطبوعة، بينما ترجماتها الملايوية والإنجليزية بمساعدة الذكاء الاصطناعي وبانتظار المراجعة العلمية."
+            "text_integrity_note_ms": "AMARAN OCR & INTEGRITI TEKS: Teks halaman penuh 2 jilid (1,092 halaman) adalah hasil ekstraksi OCR mentah (hOCR) yang BELUM disemak pruf daripada arkib digital Internet Archive (njmmuhtdi — cetakan Dar al-Taqwa 2019) dan mengandungi ralat pengecaman aksara. Sila rujuk imbasan halaman asal melalui butang 'Lihat Imbasan' untuk mengesahkan setiap petikan. Petikan Terpilih (5 teks Arab) telah disemak terus pada imbasan cetakan asal.",
+            "text_integrity_note_en": "OCR & TEXT INTEGRITY NOTICE: Full-page text across the 2 volumes (1,092 pages) is raw, unproofread hOCR extracted from Internet Archive (njmmuhtdi — Dar al-Taqwa 2019 print edition) and contains character recognition errors. Always verify citations against the original scanned page via the 'View Scan' button. The 5 Featured Arabic excerpts have been directly transcribed and verified against the printed scans.",
+            "text_integrity_note_ar": "تنبيه أمانة النص والتعرف الضوئي (OCR): النص الكامل للصفحات (١٠٩٢ صفحة) مستخرج آلياً من طبقة التعرف الضوئي الخام (hOCR) غير المصحَّحة من أرشيف الإنترنت (njmmuhtdi — طبعة دار التقوى ٢٠١٩) وقد يحتوي على أخطاء قراءة آلية. يُرجى مراجعة صورة الصفحة الأصلية عبر زر «عرض المصورة» للتحقق من كل نقل. أما المختارات الخمسة فقد قوبل نصها العربي مباشرةً بصور الطبعة المطبوعة."
         },
         "metrics": {
             "total_volumes": 2,

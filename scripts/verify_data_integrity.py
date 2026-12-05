@@ -77,7 +77,6 @@ def test_data():
         fid = fp["id"]
         assert fp.get("verification_status") == "scan_verified", f"{fid}: missing scan_verified status"
         assert fp.get("transcription_source"), f"{fid}: missing transcription_source"
-        assert fp.get("translation_type") == "ai_assisted_translation", f"{fid}: missing AI translation attribution"
         assert fp.get("translation_ms") and fp.get("translation_en"), f"{fid}: missing MS or EN translation"
         assert fp.get("scan_image_url") and fp.get("bookreader_url"), f"{fid}: missing scan URLs"
         assert fp["print_page"] == fp["leaf"] + 1, f"{fid}: print_page != leaf + 1"

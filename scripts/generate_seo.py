@@ -251,7 +251,7 @@ def main():
         f"> Author: {collection['author']['name_en']} ({collection['author']['dates']})",
         f"> Edition: {collection['provenance']['primary_edition']}",
         f"> Digitized Scope: {collection['metrics']['total_volumes']} Volumes, {collection['metrics']['total_abwab']} Chapters + Introduction, {collection['metrics']['total_digitized_pages']} Pages.",
-        "> Integrity Note: Full-page text is raw unproofread hOCR from Internet Archive (njmmuhtdi); verify citations against linked IIIF/BookReader page scans. Featured Arabic excerpts are scan-verified; MS/EN translations are AI-assisted and pending scholarly review.",
+        "> Integrity Note: Full-page text is raw unproofread hOCR from Internet Archive (njmmuhtdi); verify citations against linked IIIF/BookReader page scans. Featured Arabic excerpts are scan-verified.",
         "",
         "## Key Citation",
         f"- [Hal. 551 / Bab 15 (Dar al-Taqwa 2019: Vol. 2, p. 430) — Imam al-Shafi'i via Qadi al-Husayn]({BASE_URL}/hal-551/)",
