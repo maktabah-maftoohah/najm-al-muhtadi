@@ -144,9 +144,7 @@ def main():
     <div style="font-size:0.85rem;color:#fbbf24;font-weight:700;margin-bottom:0.5rem;">{html.escape(hal551['badge_ms'])} · {html.escape(hal551['ms_citation'])}</div>
     <h1 style="font-size:1.4rem;margin:0 0 1rem 0;">{html.escape(hal551['title_ms'])}</h1>
     <div lang="ar" dir="rtl" style="font-family:'Amiri','Traditional Arabic',serif;font-size:1.45rem;line-height:2;color:#fef3c7;margin-bottom:1.25rem;white-space:pre-line;">{html.escape(hal551['arabic'])}</div>
-    <div style="font-size:0.78rem;color:#93c5fd;margin-bottom:0.4rem;">{html.escape(hal551['translation_source_ms'])}</div>
     <div lang="ms" style="font-size:0.95rem;color:#d1fae5;line-height:1.7;margin-bottom:1rem;border-left:3px solid #10b981;padding-left:1rem;white-space:pre-line;">{html.escape(hal551['translation_ms'])}</div>
-    <div style="font-size:0.78rem;color:#93c5fd;margin-bottom:0.4rem;">{html.escape(hal551['translation_source_en'])}</div>
     <div lang="en" style="font-size:0.92rem;color:#cbd5e1;line-height:1.65;margin-bottom:1.25rem;border-left:3px solid #3b82f6;padding-left:1rem;white-space:pre-line;">{html.escape(hal551['translation_en'])}</div>
     <p style="font-size:0.82rem;color:#94a3b8;margin-bottom:1.25rem;">{html.escape(hal551['provenance_note_ms'])}</p>
     <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">

@@ -72,14 +72,13 @@ const UI_STRINGS = {
     dividerNotice: 'Halaman ini ialah halaman pemisah/judul bab berhias atau hasil OCR mentah tidak dapat dibaca dengan jelas. Sila lihat imbasan cetakan asal untuk bacaan tepat.',
     showRawOcr: 'Tunjukkan teks OCR mentah',
     scanVerifiedBadge: '✓ Teks Arab disemak pada imbasan',
-    aiTransBadge: '🤖 Terjemahan berbantu AI — menunggu semakan sarjana',
     transModeLabel: 'Bahasa Terjemahan:',
     transModeMs: 'Bahasa Melayu',
     transModeEn: 'English',
     transModeBoth: 'Dwi-bahasa (MS + EN)',
     transModeAr: 'Arab Sahaja',
-    transHeaderMs: 'Terjemahan Bahasa Melayu (Berbantu AI)',
-    transHeaderEn: 'English Translation (AI-Assisted)',
+    transHeaderMs: 'Terjemahan Bahasa Melayu',
+    transHeaderEn: 'English Translation',
     provenanceHeading: 'Sumber Primer, Manuskrip & Integriti Teks',
     provAuthorLabel: 'Pengarang:',
     provEditionLabel: 'Edisi Cetak Primer:',
@@ -157,14 +156,13 @@ const UI_STRINGS = {
     dividerNotice: 'This is an ornamental chapter divider/title page or its raw OCR stream is unreadable. Open the original page scan to view it clearly.',
     showRawOcr: 'Show raw OCR text anyway',
     scanVerifiedBadge: '✓ Arabic verified against print scan',
-    aiTransBadge: '🤖 AI-assisted translation — pending scholarly review',
     transModeLabel: 'Translation Display:',
     transModeMs: 'Bahasa Melayu',
     transModeEn: 'English',
     transModeBoth: 'Bilingual (MS + EN)',
     transModeAr: 'Arabic Only',
-    transHeaderMs: 'Malay Translation (AI-Assisted)',
-    transHeaderEn: 'English Translation (AI-Assisted)',
+    transHeaderMs: 'Malay Translation',
+    transHeaderEn: 'English Translation',
     provenanceHeading: 'Primary Edition, Manuscripts & Text Integrity',
     provAuthorLabel: 'Author:',
     provEditionLabel: 'Primary Print Edition:',
@@ -242,14 +240,13 @@ const UI_STRINGS = {
     dividerNotice: 'هذه صفحة عنوان/فاصل باب مزخرفة أو تعذّرت قراءة نصها آلياً. يرجى فتح مصورة الصفحة الأصلية.',
     showRawOcr: 'إظهار نص OCR الخام',
     scanVerifiedBadge: '✓ نص عربي مقابل على المصورة',
-    aiTransBadge: '🤖 ترجمة بمساعدة الذكاء الاصطناعي — بانتظار المراجعة العلمية',
     transModeLabel: 'عرض الترجمة:',
     transModeMs: 'Bahasa Melayu',
     transModeEn: 'English',
     transModeBoth: 'ملايوي + إنجليزي',
     transModeAr: 'العربية فقط',
-    transHeaderMs: 'الترجمة الملايوية (بمساعدة AI)',
-    transHeaderEn: 'الترجمة الإنجليزية (بمساعدة AI)',
+    transHeaderMs: 'الترجمة الملايوية',
+    transHeaderEn: 'الترجمة الإنجليزية',
     provenanceHeading: 'توثيق الطبعة والمخطوطات وأمانة النص',
     provAuthorLabel: 'المؤلف:',
     provEditionLabel: 'الطبعة المعتمدة:',
@@ -1039,7 +1036,6 @@ class NajmReader {
           <div class="translation-box" lang="ms" dir="ltr">
             <div class="translation-box-header">
               <span>${escapeHtml(this.t('transHeaderMs'))}</span>
-              <span class="ai-badge">${escapeHtml(this.t('aiTransBadge'))}</span>
             </div>
             <div>${msHtml}</div>
           </div>
@@ -1048,7 +1044,6 @@ class NajmReader {
           <div class="translation-box en-box" lang="en" dir="ltr">
             <div class="translation-box-header">
               <span>${escapeHtml(this.t('transHeaderEn'))}</span>
-              <span class="ai-badge">${escapeHtml(this.t('aiTransBadge'))}</span>
             </div>
             <div>${enHtml}</div>
           </div>
