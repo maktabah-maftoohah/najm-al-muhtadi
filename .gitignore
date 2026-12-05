@@ -13,6 +13,7 @@ node_modules/
 __pycache__/
 *.pyc
 
-# Local scratch
+# Local scratch & PDFs
 scratch/
 tmp/
+pdf/

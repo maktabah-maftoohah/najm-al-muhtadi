@@ -12,6 +12,7 @@ def test_project():
     root = Path(__file__).resolve().parent.parent
     required = [
         "index.html",
+        "flipbook.html",
         "404.html",
         "AGENTS.md",
         "README.md",
@@ -26,10 +27,13 @@ def test_project():
         "sitemap.xml",
         "llms.txt",
         "css/main.css",
+        "css/flipbook.css",
         "js/app.js",
+        "js/flipbook.js",
         "js/search-utils.js",
         "data/collection.json",
         "data/search-index.json",
+        "data/flipbook-manifest.json",
         "hal-551/index.html",
     ]
     for rel in required:
@@ -42,11 +46,16 @@ def test_project():
     tree = ET.parse(root / "sitemap.xml")
     ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = [el.text.strip() for el in tree.findall(".//sm:loc", ns) if el.text]
-    assert len(locs) == 19, f"Expected 19 URLs in sitemap.xml, got {len(locs)}"
+    assert len(locs) == 20, f"Expected 20 URLs in sitemap.xml, got {len(locs)}"
     for loc in locs:
         assert loc.startswith(BASE_URL + "/"), f"Unexpected sitemap loc: {loc}"
         rel_url = loc[len(BASE_URL) + 1:].strip("/")
-        target = root / "index.html" if not rel_url else root / rel_url / "index.html"
+        if not rel_url:
+            target = root / "index.html"
+        elif rel_url.endswith(".html"):
+            target = root / rel_url
+        else:
+            target = root / rel_url / "index.html"
         assert target.exists(), f"Sitemap URL missing file on disk: {loc} -> {target}"
 
     # Check UTF-8 without BOM, relative paths, and zero github.com links in HTML/JS

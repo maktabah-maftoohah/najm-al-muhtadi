@@ -70,13 +70,10 @@ test('findChapterForPage resolves Vol 1, Vol 2, split Bab 9, and out-of-range', 
   assert.equal(findChapterForPage(chs, 2, 1), null);
 });
 
-test('scanUrls builds valid official Archive.org IIIF and BookReader URLs', () => {
+test('scanUrls builds self-hosted WebP and flipbook.html URLs', () => {
   const u = scanUrls(2, 429);
-  assert.equal(
-    u.image,
-    'https://iiif.archive.org/image/iiif/2/njmmuhtdi%2Fnmrm2_jp2.zip%2Fnmrm2_jp2%2Fnmrm2_0429.jp2/full/1000,/0/default.jpg'
-  );
-  assert.equal(u.viewer, 'https://archive.org/details/njmmuhtdi/nmrm2/page/n429/mode/1up');
+  assert.equal(u.image, './pages/v2/0429.webp');
+  assert.equal(u.viewer, './flipbook.html?vol=2&leaf=429');
 });
 
 test('escapeHtml handles special characters and empty values', () => {

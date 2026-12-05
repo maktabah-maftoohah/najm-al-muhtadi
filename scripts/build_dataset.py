@@ -37,19 +37,14 @@ REQUIRED_FILES = [
 ]
 
 
-def make_scan_image_url(vol: int, leaf: int, width: int = 1000) -> str:
-    """Official Internet Archive IIIF Image API v2 URL for a volume leaf scan."""
-    file_id = f"nmrm{vol}"
-    return (
-        f"https://iiif.archive.org/image/iiif/2/"
-        f"{ARCHIVE_ITEM}%2F{file_id}_jp2.zip%2F{file_id}_jp2%2F{file_id}_{leaf:04d}.jp2"
-        f"/full/{width},/0/default.jpg"
-    )
+def make_scan_image_url(vol: int, leaf: int, width: int = 880) -> str:
+    """Self-hosted compressed WebP page image URL for a volume leaf."""
+    return f"./pages/v{vol}/{leaf:04d}.webp"
 
 
 def make_bookreader_url(vol: int, leaf: int) -> str:
-    """Direct Internet Archive BookReader URL for a volume leaf."""
-    return f"https://archive.org/details/{ARCHIVE_ITEM}/nmrm{vol}/page/n{leaf}/mode/1up"
+    """Direct Flipbook URL targeting a specific volume and leaf."""
+    return f"./flipbook.html?vol={vol}&leaf={leaf}"
 
 
 # Verified chapter boundaries across Vol. 1 (leaves 52..619) and Vol. 2 (leaves 5..541)

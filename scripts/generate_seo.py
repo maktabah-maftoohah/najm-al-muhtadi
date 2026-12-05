@@ -74,7 +74,12 @@ def main():
             ],
             "changefreq": "weekly",
             "priority": "1.0",
-        }
+        },
+        {
+            "loc": f"{BASE_URL}/flipbook.html",
+            "changefreq": "monthly",
+            "priority": "0.9",
+        },
     ]
 
     # 1. Dedicated page for Hal. 551 (Dar al-Taqwa 2019: Vol. 2, p. 430 / leaf 429)
@@ -149,7 +154,7 @@ def main():
     <p style="font-size:0.82rem;color:#94a3b8;margin-bottom:1.25rem;">{html.escape(hal551['provenance_note_ms'])}</p>
     <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
       <a href="{reader_href}" style="display:inline-block;background:#10b981;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Buka dalam Pembaca Penuh (Bab 15 · Jil. {target_vol} Hlm. {target_page}) ↗</a>
-      <a href="{html.escape(hal551['bookreader_url'])}" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#f59e0b;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Lihat Imbasan Asal (Archive.org) ↗</a>
+      <a href="../flipbook.html?vol={target_vol}&amp;page={target_page}" style="display:inline-block;background:#f59e0b;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Buka Flipbook Bukti (Jil. {target_vol} Hlm. {target_page}) ↗</a>
     </div>
   </main>
 </body>

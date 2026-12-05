@@ -199,22 +199,21 @@ export function findChapterForPage(chapters, volume, page) {
 }
 
 /**
- * Official Internet Archive IIIF & BookReader URLs for a given volume and 0-based leaf.
- * Item `njmmuhtdi` holds two volumes: nmrm1 (Vol. 1) and nmrm2 (Vol. 2).
+ * Self-hosted WebP page URLs + Flipbook deep-link for a given volume and 0-based leaf.
+ * Pages are pre-rendered under ./pages/v{volume}/{leaf4}.webp with zero external reliance.
  * Verified against scans: printed_page = leaf + 1 in both volumes.
  * @param {number} volume 1 or 2
  * @param {number} leaf 0-based scan leaf index
  * @returns {{image: string, imageLarge: string, imageFallback: string, viewer: string}}
  */
 export function scanUrls(volume, leaf) {
-  const book = `nmrm${volume}`;
   const padded = String(leaf).padStart(4, '0');
-  const iiifId = `njmmuhtdi%2F${book}_jp2.zip%2F${book}_jp2%2F${book}_${padded}.jp2`;
+  const localWebp = `./pages/v${volume}/${padded}.webp`;
   return {
-    image: `https://iiif.archive.org/image/iiif/2/${iiifId}/full/1000,/0/default.jpg`,
-    imageLarge: `https://iiif.archive.org/image/iiif/2/${iiifId}/full/max/0/default.jpg`,
-    imageFallback: `https://archive.org/download/njmmuhtdi/${book}_jp2.zip/${book}_jp2%2F${book}_${padded}.jp2&ext=jpg`,
-    viewer: `https://archive.org/details/njmmuhtdi/${book}/page/n${leaf}/mode/1up`
+    image: localWebp,
+    imageLarge: localWebp,
+    imageFallback: localWebp,
+    viewer: `./flipbook.html?vol=${volume}&leaf=${leaf}`
   };
 }
 

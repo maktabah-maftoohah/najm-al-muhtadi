@@ -31,7 +31,7 @@ const UI_STRINGS = {
     langTitle: 'Tukar Bahasa Paparan (MS / EN / AR)',
     heroHeading: "Najm al-Muhtadi wa Rajm al-Mu'tadi",
     heroMetaHtml: "Karya Agung Ilmu Akidah, Takwil, Tabaqat Ulama Ahlus Sunnah, dan Fatwa Tanzih (2 Jilid · 16 Bab · 1,092 Halaman).<br>Karangan <strong>Al-Imam Fakhruddin Ibn al-Mu'allim al-Qurasyi al-Dimasyqi al-Syafi'i</strong> (660–725 H / 1262–1325 M).",
-    heroBadges: ['2 Jilid Lengkap', 'Mukadimah + 16 Bab', '1,092 Halaman Digital', 'Imbasan Asal Archive.org', 'Terjemahan MS & EN'],
+    heroBadges: ['2 Jilid Lengkap', 'Mukadimah + 16 Bab', '1,092 Halaman Digital', 'Flipbook Bukti Digital', 'Terjemahan MS & EN'],
     featuredTab: 'Petikan Terpilih',
     chaptersTab: 'Katalog 16 Bab',
     readerTab: 'Pembaca Penuh',
@@ -53,7 +53,7 @@ const UI_STRINGS = {
     introWord: 'Mukadimah',
     openReader: 'Buka dalam Pembaca Penuh ↗',
     viewScan: 'Lihat Imbasan',
-    openArchive: 'Buka di Archive.org ↗',
+    openArchive: '📖 Buka Flipbook ↗',
     copyCitation: 'Salin Rujukan',
     copiedToast: 'Rujukan & pautan disalin!',
     copyFailToast: 'Gagal menyalin ke papan keratan.',
@@ -97,8 +97,8 @@ const UI_STRINGS = {
     errorLoadingHint: 'Sila muat semula halaman atau jalankan pelayan tempatan.',
     errorLoadingChapter: (n) => `Ralat memuatkan Bab ${n}`,
     scanModalTitle: 'Imbasan Halaman Asal — Dar al-Taqwa (2019)',
-    scanLoading: 'Memuatkan imbasan halaman asal daripada Internet Archive...',
-    scanError: 'Tidak dapat memuatkan imbasan secara terus (mungkin luar talian atau pelayan Archive.org perlahan).',
+    scanLoading: 'Memuatkan imbasan halaman asal...',
+    scanError: 'Tidak dapat memuatkan imbasan halaman.',
     scanCompareBtn: 'Banding Teks',
     scanOcrHeader: 'Teks Halaman',
     footerPortal: 'Portal Utama',
@@ -112,7 +112,7 @@ const UI_STRINGS = {
     langTitle: 'Switch Interface Language (MS / EN / AR)',
     heroHeading: "Najm al-Muhtadi wa Rajm al-Mu'tadi",
     heroMetaHtml: "Classical Treatise on Sunni Creed, Ta'wil, Generations of Ash'ari Scholars & Juristic Verdicts (2 Volumes · 16 Chapters · 1,092 Pages).<br>By <strong>Imam Fakhruddin Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i</strong> (660–725 AH / 1262–1325 CE).",
-    heroBadges: ['2 Complete Volumes', 'Intro + 16 Chapters', '1,092 Digitized Pages', 'Archive.org Page Scans', 'Malay & English Translations'],
+    heroBadges: ['2 Complete Volumes', 'Intro + 16 Chapters', '1,092 Digitized Pages', 'Evidence Flipbook', 'Malay & English Translations'],
     featuredTab: 'Featured Excerpts',
     chaptersTab: '16-Chapter Catalogue',
     readerTab: 'Full Text Reader',
@@ -134,7 +134,7 @@ const UI_STRINGS = {
     introWord: 'Introduction',
     openReader: 'Open in Full Reader ↗',
     viewScan: 'View Scan',
-    openArchive: 'Open on Archive.org ↗',
+    openArchive: '📖 Open Flipbook ↗',
     copyCitation: 'Copy Citation',
     copiedToast: 'Citation & link copied!',
     copyFailToast: 'Could not copy to clipboard.',
@@ -178,8 +178,8 @@ const UI_STRINGS = {
     errorLoadingHint: 'Please reload the page or run the local server.',
     errorLoadingChapter: (n) => `Error loading Chapter ${n}`,
     scanModalTitle: 'Original Printed Page Scan — Dar al-Taqwa (2019)',
-    scanLoading: 'Loading original page scan from Internet Archive...',
-    scanError: 'Could not load the scan image directly (you may be offline or Archive.org is slow).',
+    scanLoading: 'Loading original page scan...',
+    scanError: 'Could not load the page scan image.',
     scanCompareBtn: 'Compare Text',
     scanOcrHeader: 'Page Text',
     footerPortal: 'Main Portal',
@@ -215,7 +215,7 @@ const UI_STRINGS = {
     introWord: 'المقدمة',
     openReader: 'افتح في القارئ الكامل ↗',
     viewScan: 'عرض المصورة',
-    openArchive: 'فتح في Archive.org ↗',
+    openArchive: '📖 فتح في المتصفح ↗',
     copyCitation: 'نسخ الإحالة',
     copiedToast: 'تم نسخ الإحالة والرابط!',
     copyFailToast: 'تعذر النسخ إلى الحافظة.',
@@ -259,8 +259,8 @@ const UI_STRINGS = {
     errorLoadingHint: 'يرجى إعادة تحميل الصفحة أو تشغيل الخادم المحلي.',
     errorLoadingChapter: (n) => `خطأ في تحميل الباب ${n}`,
     scanModalTitle: 'مصورة الصفحة الأصلية — طبعة دار التقوى (٢٠١٩)',
-    scanLoading: 'جارٍ تحميل مصورة الصفحة الأصلية من أرشيف الإنترنت...',
-    scanError: 'تعذر تحميل صورة الصفحة مباشرةً (قد تكون غير متصل بالإنترنت أو الخادم بطيء).',
+    scanLoading: 'جارٍ تحميل مصورة الصفحة الأصلية...',
+    scanError: 'تعذر تحميل صورة الصفحة.',
     scanCompareBtn: 'مقارنة النص',
     scanOcrHeader: 'نص الصفحة',
     footerPortal: 'البوابة الرئيسية',
@@ -1060,6 +1060,9 @@ class NajmReader {
               <button type="button" class="btn-accent open-scan-btn" data-bab="${p.chapter}" data-vol="${p.volume}" data-page="${p.print_page}" data-leaf="${leaf}">
                 <span aria-hidden="true">📷</span> ${escapeHtml(this.t('viewScan'))}
               </button>
+              <a class="btn-pill" style="text-decoration:none;" href="./flipbook.html?vol=${p.volume}&amp;page=${p.print_page}">
+                ${escapeHtml(this.t('openArchive'))}
+              </a>
               <button type="button" class="btn-pill copy-cite-btn" data-id="${escapeHtml(p.id)}">
                 <span aria-hidden="true">📋</span> ${escapeHtml(this.t('copyCitation'))}
               </button>
@@ -1285,6 +1288,9 @@ class NajmReader {
                     <button type="button" class="btn-accent open-scan-btn" data-vol="${p.volume}" data-page="${p.page}" data-leaf="${leaf}">
                       <span aria-hidden="true">📷</span> ${escapeHtml(this.t('viewScan'))}
                     </button>
+                    <a class="btn-pill" style="text-decoration:none;" href="./flipbook.html?vol=${p.volume}&amp;page=${p.page}">
+                      ${escapeHtml(this.t('openArchive'))}
+                    </a>
                     <button type="button" class="btn-pill copy-page-link" data-vol="${p.volume}" data-page="${p.page}">
                       <span aria-hidden="true">🔗</span> ${escapeHtml(this.t('copyCitation'))}
                     </button>

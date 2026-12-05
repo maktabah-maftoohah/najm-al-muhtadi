@@ -1,0 +1,20 @@
+{
+  "collection": "najm-al-muhtadi",
+  "format": "webp",
+  "width": 880,
+  "quality": 72,
+  "volumes": {
+    "1": {
+      "volume": 1,
+      "total_leaves": 640,
+      "dir": "./pages/v1",
+      "total_mb": 38.59
+    },
+    "2": {
+      "volume": 2,
+      "total_leaves": 672,
+      "dir": "./pages/v2",
+      "total_mb": 42.84
+    }
+  }
+}

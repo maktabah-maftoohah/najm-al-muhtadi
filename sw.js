@@ -1,13 +1,17 @@
-const CACHE_NAME = 'najm-muhtadi-v2';
+const CACHE_NAME = 'najm-muhtadi-v3';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
+  './flipbook.html',
   './404.html',
   './css/main.css?v=2',
+  './css/flipbook.css?v=1',
   './js/app.js?v=2',
+  './js/flipbook.js?v=1',
   './js/search-utils.js',
   './data/collection.json',
   './data/search-index.json',
+  './data/flipbook-manifest.json',
   './manifest.webmanifest',
   './icon.svg'
 ];
