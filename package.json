@@ -1,14 +1,15 @@
 {
   "name": "najm-al-muhtadi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي) by Imam Fakhruddin Ibn al-Mu'allim al-Qurashi (660-725 AH)",
   "private": false,
   "type": "module",
   "scripts": {
     "serve": "python scripts/serve.py --port 8000",
     "build-data": "python scripts/build_dataset.py",
+    "refresh-data": "python scripts/build_dataset.py --from-existing",
     "build-seo": "python scripts/generate_seo.py",
-    "verify": "python scripts/verify_project.py && python scripts/verify_data_integrity.py",
+    "verify": "python scripts/verify_project.py && python scripts/verify_data_integrity.py && node --test tests/search-utils.test.mjs",
     "test": "npm run verify"
   },
   "keywords": [

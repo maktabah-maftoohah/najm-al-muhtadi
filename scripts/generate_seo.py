@@ -77,7 +77,7 @@ def main():
         }
     ]
 
-    # 1. Dedicated page for Hal. 551 (famous Shafi'i / Qadi al-Husayn citation in Bab 15)
+    # 1. Dedicated page for Hal. 551 (Dar al-Taqwa 2019: Vol. 2, p. 430 / leaf 429)
     hal551 = next((p for p in featured if p["id"] == "hal-551-nas-shafii"), None)
     if hal551:
         hal_dir = ROOT / "hal-551"
@@ -94,6 +94,10 @@ def main():
             "changefreq": "monthly",
             "priority": "0.95",
         })
+
+        target_vol = hal551["volume"]
+        target_page = hal551["print_page"]
+        reader_href = f"../index.html?view=reader&amp;bab=15&amp;vol={target_vol}&amp;page={target_page}"
 
         hal_ld = {
             "@context": "https://schema.org",
@@ -134,16 +138,21 @@ def main():
   <script type="application/ld+json">
 {json.dumps(hal_ld, ensure_ascii=False, indent=2)}
   </script>
-  <meta http-equiv="refresh" content="0; url=../index.html?view=reader&amp;bab=15&amp;vol=2&amp;page=429">
 </head>
 <body style="background:#064e3b;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;padding:1.5rem;">
   <main style="max-width:760px;background:#022c22;border:1px solid rgba(245,158,11,0.45);border-radius:16px;padding:2rem;">
     <div style="font-size:0.85rem;color:#fbbf24;font-weight:700;margin-bottom:0.5rem;">{html.escape(hal551['badge_ms'])} · {html.escape(hal551['ms_citation'])}</div>
     <h1 style="font-size:1.4rem;margin:0 0 1rem 0;">{html.escape(hal551['title_ms'])}</h1>
     <div lang="ar" dir="rtl" style="font-family:'Amiri','Traditional Arabic',serif;font-size:1.45rem;line-height:2;color:#fef3c7;margin-bottom:1.25rem;white-space:pre-line;">{html.escape(hal551['arabic'])}</div>
+    <div style="font-size:0.78rem;color:#93c5fd;margin-bottom:0.4rem;">{html.escape(hal551['translation_source_ms'])}</div>
     <div lang="ms" style="font-size:0.95rem;color:#d1fae5;line-height:1.7;margin-bottom:1rem;border-left:3px solid #10b981;padding-left:1rem;white-space:pre-line;">{html.escape(hal551['translation_ms'])}</div>
-    <div lang="en" style="font-size:0.92rem;color:#94a3b8;line-height:1.65;margin-bottom:1.5rem;border-left:3px solid #64748b;padding-left:1rem;white-space:pre-line;">{html.escape(hal551['translation_en'])}</div>
-    <a href="../index.html?view=reader&amp;bab=15&amp;vol=2&amp;page=429" style="display:inline-block;background:#10b981;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Buka dalam Pembaca Penuh (Bab 15 · Jil. 2 Hlm. 429) ↗</a>
+    <div style="font-size:0.78rem;color:#93c5fd;margin-bottom:0.4rem;">{html.escape(hal551['translation_source_en'])}</div>
+    <div lang="en" style="font-size:0.92rem;color:#cbd5e1;line-height:1.65;margin-bottom:1.25rem;border-left:3px solid #3b82f6;padding-left:1rem;white-space:pre-line;">{html.escape(hal551['translation_en'])}</div>
+    <p style="font-size:0.82rem;color:#94a3b8;margin-bottom:1.25rem;">{html.escape(hal551['provenance_note_ms'])}</p>
+    <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+      <a href="{reader_href}" style="display:inline-block;background:#10b981;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Buka dalam Pembaca Penuh (Bab 15 · Jil. {target_vol} Hlm. {target_page}) ↗</a>
+      <a href="{html.escape(hal551['bookreader_url'])}" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:#f59e0b;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Lihat Imbasan Asal (Archive.org) ↗</a>
+    </div>
   </main>
 </body>
 </html>
@@ -171,7 +180,10 @@ def main():
 
         ch_json_path = DATA_DIR / "chapters" / f"{num:02d}.json"
         ch_data = json.loads(ch_json_path.read_text(encoding="utf-8"))
-        excerpt_ar = (ch_data["pages"][0]["text"][:600] if ch_data.get("pages") else "").strip()
+        # Prefer first readable text page (skip ornamental title/divider noise pages)
+        readable = [p for p in ch_data.get("pages", []) if p.get("page_type") == "text"]
+        first_clean = readable[0] if readable else (ch_data["pages"][0] if ch_data.get("pages") else None)
+        excerpt_ar = (first_clean["text"][:600] if first_clean else "").strip()
 
         page_title = f"{ch['title_ms']} — Najm al-Muhtadi | Maktabah Maftoohah"
         ch_ld = {
@@ -215,7 +227,6 @@ def main():
   <script type="application/ld+json">
 {json.dumps(ch_ld, ensure_ascii=False, indent=2)}
   </script>
-  <meta http-equiv="refresh" content="0; url=../../index.html?view=reader&amp;bab={num}">
 </head>
 <body style="background:#064e3b;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;padding:1.5rem;">
   <main style="max-width:740px;background:#022c22;border:1px solid rgba(16,185,129,0.4);border-radius:16px;padding:2rem;">
@@ -223,7 +234,8 @@ def main():
     <h1 style="font-size:1.35rem;margin:0 0 0.4rem 0;">{html.escape(ch['title_ms'])}</h1>
     <div lang="ar" dir="rtl" style="font-family:'Amiri','Traditional Arabic',serif;font-size:1.45rem;color:#fbbf24;margin-bottom:1rem;">{html.escape(ch['title_ar'])}</div>
     <p lang="ms" style="font-size:0.95rem;color:#d1fae5;line-height:1.65;margin-bottom:0.85rem;">{html.escape(ch['summary_ms'])}</p>
-    <p lang="en" style="font-size:0.9rem;color:#94a3b8;line-height:1.6;margin-bottom:1.15rem;">{html.escape(ch['summary_en'])}</p>
+    <p lang="en" style="font-size:0.9rem;color:#cbd5e1;line-height:1.6;margin-bottom:1.15rem;">{html.escape(ch['summary_en'])}</p>
+    <div style="font-size:0.78rem;color:#fbbf24;margin-bottom:0.4rem;">Pratonton OCR Mentah (Belum Disemak Pruf — Rujuk Imbasan Asal di Pembaca)</div>
     <div lang="ar" dir="rtl" style="font-family:'Amiri','Traditional Arabic',serif;font-size:1.25rem;color:#fef3c7;background:rgba(255,255,255,0.05);padding:1rem;border-radius:10px;line-height:1.9;margin-bottom:1.25rem;">{html.escape(excerpt_ar)}...</div>
     <a href="../../index.html?view=reader&amp;bab={num}" style="display:inline-block;background:#10b981;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Buka Bab Penuh ({ch['total_pages']} Halaman) ↗</a>
   </main>
@@ -241,9 +253,10 @@ def main():
         f"> Author: {collection['author']['name_en']} ({collection['author']['dates']})",
         f"> Edition: {collection['provenance']['primary_edition']}",
         f"> Digitized Scope: {collection['metrics']['total_volumes']} Volumes, {collection['metrics']['total_abwab']} Chapters + Introduction, {collection['metrics']['total_digitized_pages']} Pages.",
+        "> Integrity Note: Full-page text is raw unproofread hOCR from Internet Archive (njmmuhtdi); verify citations against linked IIIF/BookReader page scans. Featured Arabic excerpts are scan-verified; MS/EN translations are AI-assisted and pending scholarly review.",
         "",
         "## Key Citation",
-        f"- [Hal. 551 / Bab 15 (Vol. 2, p. 429) — Imam al-Shafi'i via Qadi al-Husayn]({BASE_URL}/hal-551/)",
+        f"- [Hal. 551 / Bab 15 (Dar al-Taqwa 2019: Vol. 2, p. 430) — Imam al-Shafi'i via Qadi al-Husayn]({BASE_URL}/hal-551/)",
         "",
         "## Chapters",
     ]

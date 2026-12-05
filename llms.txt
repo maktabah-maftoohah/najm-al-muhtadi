@@ -2,9 +2,10 @@
 > Author: Imam Fakhruddin Abu 'Abdillah Muhammad ibn Muhammad Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i (660–725 H (1262–1325 M))
 > Edition: Dar al-Taqwa, Damascus (1st Ed., 1440 AH / 2019 CE, 2 Volumes, ed. Bilal Muhammad Hatim al-Saqqa)
 > Digitized Scope: 2 Volumes, 16 Chapters + Introduction, 1092 Pages.
+> Integrity Note: Full-page text is raw unproofread hOCR from Internet Archive (njmmuhtdi); verify citations against linked IIIF/BookReader page scans. Featured Arabic excerpts are scan-verified; MS/EN translations are AI-assisted and pending scholarly review.
 
 ## Key Citation
-- [Hal. 551 / Bab 15 (Vol. 2, p. 429) — Imam al-Shafi'i via Qadi al-Husayn](https://maktabah-maftoohah.github.io/najm-al-muhtadi/hal-551/)
+- [Hal. 551 / Bab 15 (Dar al-Taqwa 2019: Vol. 2, p. 430) — Imam al-Shafi'i via Qadi al-Husayn](https://maktabah-maftoohah.github.io/najm-al-muhtadi/hal-551/)
 
 ## Chapters
 - [Mukadimah, Khutbah Kitab & Manhaj Pengarang (مقدمة الكتاب وخطبته ومنهج المؤلف)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/0/): 91 pages
@@ -20,7 +21,7 @@
 - [Bab 10: Ulama Sezaman Pengarang yang Mendukung Akidah Ahlus Sunnah (الباب العاشر: في ذكر العلماء المعاصرين المؤيدين للحق الناصرين)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/10/): 188 pages
 - [Bab 11: Kritikan Sanad & Jarh terhadap Riwayat-riwayat Mungkar dalam Akidah (الباب الحادي عشر: في الطعن على رواة أحاديث مناكير وتجريح رجالهم بشهادة العلماء المشاهير)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/11/): 46 pages
 - [Bab 12: Jawapan terhadap Persoalan Kalamullah & Istiwa' Mengikut Ahlus Sunnah (الباب الثاني عشر: جواب السائل على مذهب أهل الحق)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/12/): 34 pages
-- [Bab 13: Panduan Takwil bagi Lafaz-lafaz Mutasyabihat (الباب الثالث عشر: الإشارة إلى تأويل الظواهر الموهمة)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/13/): 21 pages
+- [Bab 13: Panduan Takwil bagi Lafaz-lafaz Mutasyabihat (الباب الثالث عشر: الإشارة المفهمة إلى تأويل الظواهر الموهمة)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/13/): 21 pages
 - [Bab 14: Analisis Kesan Akidah Terhadap Empat Fatwa & Pembahagian Musyabbihah (الباب الرابع عشر: ما يؤدي إليه مذهبهم في الفتاوى الأربع التي أفتوا فيها)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/14/): 16 pages
 - [Bab 15: Himpunan Fatwa Para Ulama Terdahulu hingga Zaman Pengarang (الباب الخامس عشر: فتيا العلماء ممن تقدم إلى زماننا فيهم)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/15/): 49 pages
 - [Bab 16: Peringatan, Sejarah Peristiwa & Dokumen Rasmi Pengisytiharan (6 Fasal) (الباب السادس عشر: في التحذير من فئتهم والإنكار على من سلك طريقهم — وفيه ستة فصول)](https://maktabah-maftoohah.github.io/najm-al-muhtadi/bab/16/): 65 pages

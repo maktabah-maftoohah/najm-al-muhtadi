@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi</title>
-  <meta name="description" content="Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي) karya Imam Fakhruddin Ibn al-Mu'allim al-Qurasyi (660–725 H) — Edisi digital 2 jilid, 16 bab, lengkap dengan carian penuh, rujukan hal. 551, dan paparan dwi-bahasa Melayu & Inggeris.">
+  <meta name="description" content="Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي) karya Imam Fakhruddin Ibn al-Mu'allim al-Qurasyi (660–725 H) — Edisi digital 2 jilid, 16 bab, lengkap dengan pemapar imbasan halaman asal, carian penuh, rujukan hal. 551 (Jil. 2 Hlm. 430), dan terjemahan Melayu & Inggeris.">
   <link rel="canonical" href="https://maktabah-maftoohah.github.io/najm-al-muhtadi/">
 
   <!-- Multilingual Alternates -->
@@ -17,7 +17,7 @@
   <meta property="og:type" content="book">
   <meta property="og:site_name" content="Maktabah Maftoohah">
   <meta property="og:title" content="Najm al-Muhtadi wa Rajm al-Mu'tadi (نجم المهتدي ورجم المعتدي)">
-  <meta property="og:description" content="Kitab klasik akidah, takwil, tabaqat ulama Ahlus Sunnah, dan fatwa tanzih oleh Imam Ibn al-Mu'allim al-Qurasyi (w. 725 H) — 2 Jilid, 16 Bab, 1,092 Halaman Digital.">
+  <meta property="og:description" content="Kitab klasik akidah, takwil, tabaqat ulama Ahlus Sunnah, dan fatwa tanzih oleh Imam Ibn al-Mu'allim al-Qurasyi (w. 725 H) — 2 Jilid, 16 Bab, 1,092 Halaman Digital dengan pemapar imbasan asal.">
   <meta property="og:url" content="https://maktabah-maftoohah.github.io/najm-al-muhtadi/">
   <meta property="og:image" content="https://maktabah-maftoohah.github.io/najm-al-muhtadi/icon.svg">
 
@@ -31,6 +31,11 @@
     "url": "https://maktabah-maftoohah.github.io/najm-al-muhtadi/",
     "inLanguage": ["ar", "ms", "en"],
     "numberOfPages": 1092,
+    "bookEdition": "Dar al-Taqwa, Damascus (1st Ed., 1440 AH / 2019 CE, 2 Volumes)",
+    "editor": {
+      "@type": "Person",
+      "name": "Bilal Muhammad Hatim al-Saqqa"
+    },
     "author": {
       "@type": "Person",
       "name": "Imam Fakhruddin Abu 'Abdillah Muhammad ibn Muhammad Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i",
@@ -49,7 +54,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./css/main.css?v=1">
+  <link rel="stylesheet" href="./css/main.css?v=2">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="manifest" href="./manifest.webmanifest">
   <meta name="theme-color" content="#064e3b">
@@ -57,17 +62,17 @@
 <body>
   <header class="app-header">
     <div class="header-container">
-      <a href="https://maktabah-maftoohah.github.io/" class="brand-link" title="Ke Portal Maktabah Maftoohah">
+      <a href="https://maktabah-maftoohah.github.io/" class="brand-link" id="brandLink" title="Ke Portal Maktabah Maftoohah">
         <img src="./icon.svg" alt="Najm al-Muhtadi Logo" class="brand-logo">
         <div class="brand-group">
           <h1 class="app-title">Najm al-Muhtadi</h1>
-          <p class="app-title-ar" dir="rtl">نجم المهتدي ورجم المعتدي</p>
+          <p class="app-title-ar" lang="ar" dir="rtl">نجم المهتدي ورجم المعتدي</p>
         </div>
       </a>
       <div class="header-actions">
-        <button id="quickHal551Btn" class="btn-accent" title="Terus ke Bab 15 — Rujukan Hal. 551 (Jil. 2 Hlm. 429)">★ Hal. 551</button>
+        <button id="quickHal551Btn" class="btn-accent" title="Terus ke Bab 15 — Rujukan Hal. 551 (Jil. 2 Hlm. 430)"><span aria-hidden="true">★</span> <span id="quickHal551Label">Hal. 551</span></button>
         <button id="themeToggle" class="btn-icon" title="Tukar Tema (Gelap / Terang)" aria-label="Tukar Tema">🌙</button>
-        <button id="langToggle" class="btn-pill" title="Tukar Bahasa Paparan">MS</button>
+        <button id="langToggle" class="btn-pill" title="Tukar Bahasa Paparan (MS / EN / AR)" aria-label="Tukar Bahasa">MS</button>
       </div>
     </div>
   </header>
@@ -76,7 +81,7 @@
     <!-- Hero Section -->
     <section class="hero-section">
       <h2 id="heroHeading" class="hero-heading">Najm al-Muhtadi wa Rajm al-Mu'tadi</h2>
-      <h3 class="hero-heading-ar" dir="rtl">نجم المهتدي ورجم المعتدي</h3>
+      <h3 class="hero-heading-ar" lang="ar" dir="rtl">نجم المهتدي ورجم المعتدي</h3>
       <p id="heroMeta" class="hero-meta">
         Karya Agung Ilmu Akidah, Takwil, Tabaqat Ulama Ahlus Sunnah, dan Fatwa Tanzih (2 Jilid · 16 Bab · 1,092 Halaman).<br>
         Karangan <strong>Al-Imam Fakhruddin Ibn al-Mu'allim al-Qurasyi al-Dimasyqi al-Syafi'i</strong> (660–725 H / 1262–1325 M).
@@ -85,8 +90,8 @@
         <span class="badge-tag">2 Jilid Lengkap</span>
         <span class="badge-tag">Mukadimah + 16 Bab</span>
         <span class="badge-tag">1,092 Halaman Digital</span>
-        <span class="badge-tag">Akidah &amp; Ilmu Kalam</span>
-        <span class="badge-tag">Sifar-Bina · Luar Talian (PWA)</span>
+        <span class="badge-tag">Imbasan Asal Archive.org</span>
+        <span class="badge-tag">Terjemahan MS &amp; EN</span>
       </div>
     </section>
 
@@ -95,7 +100,7 @@
       <!-- Search Bar -->
       <div class="search-row">
         <div class="search-wrapper">
-          <span class="search-icon">🔍</span>
+          <span class="search-icon" aria-hidden="true">🔍</span>
           <input
             type="search"
             id="searchInput"
@@ -103,26 +108,26 @@
             placeholder="Cari tajuk bab, ulama, atau teks Arab (tanpa baris)..."
             autocomplete="off"
           >
-          <button id="searchClear" class="search-clear" style="display:none;" title="Padam Carian">&times;</button>
+          <button id="searchClear" class="search-clear" style="display:none;" title="Padam Carian" aria-label="Padam Carian">&times;</button>
         </div>
         <button id="deepSearchBtn" class="btn-primary" title="Cari merentasi keseluruhan 1,092 halaman dalam 17 fail bab">
-          🔎 Carian Penuh Kitab
+          <span aria-hidden="true">🔎</span> <span class="btn-label">Carian Penuh Kitab</span>
         </button>
       </div>
 
       <!-- Navigation Tabs & Font Controls -->
       <div class="tabs-bar">
-        <div class="view-toggles">
-          <button id="viewFeaturedBtn" class="btn-pill active">★ Petikan Terpilih</button>
-          <button id="viewChaptersBtn" class="btn-pill">📚 Katalog 16 Bab</button>
-          <button id="viewReaderBtn" class="btn-pill">📜 Pembaca Penuh</button>
+        <div class="view-toggles" role="tablist" aria-label="Mod Paparan">
+          <button id="viewFeaturedBtn" class="btn-pill active" role="tab" aria-selected="true"><span aria-hidden="true">★</span> <span class="btn-label">Petikan Terpilih</span></button>
+          <button id="viewChaptersBtn" class="btn-pill" role="tab" aria-selected="false"><span aria-hidden="true">📚</span> <span class="btn-label">Katalog 16 Bab</span></button>
+          <button id="viewReaderBtn" class="btn-pill" role="tab" aria-selected="false"><span aria-hidden="true">📜</span> <span class="btn-label">Pembaca Penuh</span></button>
         </div>
 
         <div class="font-controls">
           <span id="fontLabel">Saiz Arab:</span>
-          <button id="fontDecBtn" class="btn-icon" title="Kecilkan Saiz Teks Arab">A-</button>
-          <button id="fontResetBtn" class="btn-icon" title="Set Semula Saiz">A</button>
-          <button id="fontIncBtn" class="btn-icon" title="Besarkan Saiz Teks Arab">A+</button>
+          <button id="fontDecBtn" class="btn-icon" title="Kecilkan Saiz Teks Arab" aria-label="Kecilkan Saiz Teks Arab">A-</button>
+          <button id="fontResetBtn" class="btn-icon" title="Set Semula Saiz" aria-label="Set Semula Saiz">A</button>
+          <button id="fontIncBtn" class="btn-icon" title="Besarkan Saiz Teks Arab" aria-label="Besarkan Saiz Teks Arab">A+</button>
         </div>
       </div>
 
@@ -143,18 +148,52 @@
     </aside>
   </main>
 
+  <!-- Page Scan Viewer Modal -->
+  <div id="scanModal" class="scan-modal" role="dialog" aria-modal="true" aria-labelledby="scanModalTitle" hidden>
+    <div class="scan-modal-backdrop" id="scanModalBackdrop"></div>
+    <div class="scan-modal-dialog">
+      <div class="scan-modal-header">
+        <div class="scan-modal-title-group">
+          <h3 id="scanModalTitle" class="scan-modal-title">Imbasan Halaman Asal</h3>
+          <p id="scanModalMeta" class="scan-modal-meta"></p>
+        </div>
+        <div class="scan-modal-toolbar">
+          <button type="button" class="btn-icon" id="scanPrevBtn" title="Halaman Sebelumnya">←</button>
+          <button type="button" class="btn-icon" id="scanNextBtn" title="Halaman Seterusnya">→</button>
+          <button type="button" class="btn-icon" id="scanZoomOutBtn" title="Kecilkan">−</button>
+          <button type="button" class="btn-icon" id="scanZoomResetBtn" title="100%">100%</button>
+          <button type="button" class="btn-icon" id="scanZoomInBtn" title="Besarkan">+</button>
+          <button type="button" class="btn-pill" id="scanCompareBtn">OCR</button>
+          <a id="scanArchiveLink" class="btn-accent" href="#" target="_blank" rel="noopener noreferrer">Archive.org ↗</a>
+          <button type="button" class="btn-icon scan-close-btn" id="scanCloseBtn" aria-label="Tutup">&times;</button>
+        </div>
+      </div>
+      <div class="scan-modal-body" id="scanModalBody">
+        <div class="scan-image-pane" id="scanImagePane">
+          <div class="scan-loading" id="scanLoading">Memuatkan imbasan halaman asal...</div>
+          <img id="scanImageEl" class="scan-image" alt="Imbasan Halaman Asal" hidden>
+          <div class="scan-error" id="scanError" hidden></div>
+        </div>
+        <div class="scan-ocr-pane" id="scanOcrPane" hidden>
+          <div class="scan-ocr-header" id="scanOcrHeader">OCR Mentah (Belum Disemak Pruf)</div>
+          <div class="scan-ocr-text" id="scanOcrText" lang="ar" dir="rtl"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <footer class="app-footer">
-    <nav class="footer-nav">
-      <a href="https://maktabah-maftoohah.github.io/" class="footer-link">Portal Utama</a>
+    <nav class="footer-nav" id="footerNav">
+      <a href="https://maktabah-maftoohah.github.io/" class="footer-link" id="footerPortalLink">Portal Utama</a>
       <a href="https://maktabah-maftoohah.github.io/al-quran/" class="footer-link">Al-Quran</a>
       <a href="https://maktabah-maftoohah.github.io/sahih-al-bukhari/" class="footer-link">Sahih al-Bukhari</a>
       <a href="https://maktabah-maftoohah.github.io/sahih-muslim/" class="footer-link">Sahih Muslim</a>
       <a href="https://maktabah-maftoohah.github.io/musnad-al-shafii/" class="footer-link">Musnad al-Syafi'i</a>
       <a href="https://maktabah-maftoohah.github.io/al-durar-al-saniyyah/" class="footer-link">Al-Durar al-Saniyyah</a>
     </nav>
-    <p>Maktabah Maftoohah (المكتبة المفتوحة) — Inisiatif Pemeliharaan Khazanah Warisan Islam Terbuka &amp; Sifar-Bina.</p>
+    <p id="footerTagline">Maktabah Maftoohah (المكتبة المفتوحة) — Inisiatif Pemeliharaan Khazanah Warisan Islam Terbuka &amp; Sifar-Bina.</p>
   </footer>
 
-  <script type="module" src="./js/app.js?v=1"></script>
+  <script type="module" src="./js/app.js?v=2"></script>
 </body>
 </html>

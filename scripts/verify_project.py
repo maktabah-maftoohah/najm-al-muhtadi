@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Project structure, encoding, subpath, and invariant verification for najm-al-muhtadi."""
+"""Project structure, encoding, subpath, sitemap, and invariant verification for najm-al-muhtadi."""
 import os
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
-TEXT_EXTS = {".json", ".js", ".css", ".html", ".py", ".md", ".xml", ".txt", ".webmanifest", ".yml"}
+TEXT_EXTS = {".json", ".js", ".mjs", ".css", ".html", ".py", ".md", ".xml", ".txt", ".webmanifest", ".yml"}
+BASE_URL = "https://maktabah-maftoohah.github.io/najm-al-muhtadi"
 
 
 def test_project():
@@ -15,6 +17,8 @@ def test_project():
         "README.md",
         ".nojekyll",
         ".gitignore",
+        ".vscode/launch.json",
+        ".vscode/tasks.json",
         "manifest.webmanifest",
         "sw.js",
         "icon.svg",
@@ -23,6 +27,7 @@ def test_project():
         "llms.txt",
         "css/main.css",
         "js/app.js",
+        "js/search-utils.js",
         "data/collection.json",
         "data/search-index.json",
         "hal-551/index.html",
@@ -32,6 +37,17 @@ def test_project():
 
     for i in range(17):
         assert (root / "bab" / str(i) / "index.html").exists(), f"Missing static SEO page: bab/{i}/index.html"
+
+    # Verify every sitemap.xml <loc> resolves to an existing index.html on disk
+    tree = ET.parse(root / "sitemap.xml")
+    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    locs = [el.text.strip() for el in tree.findall(".//sm:loc", ns) if el.text]
+    assert len(locs) == 19, f"Expected 19 URLs in sitemap.xml, got {len(locs)}"
+    for loc in locs:
+        assert loc.startswith(BASE_URL + "/"), f"Unexpected sitemap loc: {loc}"
+        rel_url = loc[len(BASE_URL) + 1:].strip("/")
+        target = root / "index.html" if not rel_url else root / rel_url / "index.html"
+        assert target.exists(), f"Sitemap URL missing file on disk: {loc} -> {target}"
 
     # Check UTF-8 without BOM, relative paths, and zero github.com links in HTML/JS
     for dirpath, dirnames, filenames in os.walk(root):
