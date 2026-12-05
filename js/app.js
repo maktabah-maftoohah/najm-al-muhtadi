@@ -81,7 +81,6 @@ const UI_STRINGS = {
     provAuthorLabel: 'Pengarang:',
     provEditionLabel: 'Edisi Cetak Primer:',
     provManuscriptLabel: 'Manuskrip Rujukan:',
-    provDigitalLabel: 'Arkib Digital Terbuka:',
     noResults: 'Tiada Padanan Ditemui',
     clearFilterBtn: 'Padam Penapis',
     tryDeepSearchHint: 'Cuba klik butang di bawah untuk mencari dalam keseluruhan 1,092 halaman.',
@@ -163,7 +162,6 @@ const UI_STRINGS = {
     provAuthorLabel: 'Author:',
     provEditionLabel: 'Primary Print Edition:',
     provManuscriptLabel: 'Reference Manuscripts:',
-    provDigitalLabel: 'Open Digital Archive:',
     noResults: 'No Matches Found',
     clearFilterBtn: 'Clear Filter',
     tryDeepSearchHint: 'Click below to search across all 1,092 pages of the book.',
@@ -245,7 +243,6 @@ const UI_STRINGS = {
     provAuthorLabel: 'المؤلف:',
     provEditionLabel: 'الطبعة المعتمدة:',
     provManuscriptLabel: 'المخطوطات المرجعية:',
-    provDigitalLabel: 'الأرشيف الرقمي المفتوح:',
     noResults: 'لا توجد نتائج مطابقة',
     clearFilterBtn: 'مسح التصفية',
     tryDeepSearchHint: 'اضغط على الزر أدناه للبحث في جميع صفحات الكتاب (١٠٩٢ صفحة).',
@@ -1576,7 +1573,6 @@ class NajmReader {
       <ul>
         <li><strong>${escapeHtml(this.t('provEditionLabel'))}</strong> ${escapeHtml(prov.primary_edition)}</li>
         <li><strong>${escapeHtml(this.t('provManuscriptLabel'))}</strong> ${prov.manuscripts.map(m => escapeHtml(m)).join(' · ')}</li>
-        <li><strong>${escapeHtml(this.t('provDigitalLabel'))}</strong> ${escapeHtml(prov.digital_source)}</li>
       </ul>
     `;
   }
