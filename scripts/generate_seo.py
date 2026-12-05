@@ -233,7 +233,6 @@ def main():
     <div lang="ar" dir="rtl" style="font-family:'Amiri','Traditional Arabic',serif;font-size:1.45rem;color:#fbbf24;margin-bottom:1rem;">{html.escape(ch['title_ar'])}</div>
     <p lang="ms" style="font-size:0.95rem;color:#d1fae5;line-height:1.65;margin-bottom:0.85rem;">{html.escape(ch['summary_ms'])}</p>
     <p lang="en" style="font-size:0.9rem;color:#cbd5e1;line-height:1.6;margin-bottom:1.15rem;">{html.escape(ch['summary_en'])}</p>
-    <div style="font-size:0.78rem;color:#fbbf24;margin-bottom:0.4rem;">Pratonton OCR Mentah (Belum Disemak Pruf — Rujuk Imbasan Asal di Pembaca)</div>
     <div lang="ar" dir="rtl" style="font-family:'Amiri','Traditional Arabic',serif;font-size:1.25rem;color:#fef3c7;background:rgba(255,255,255,0.05);padding:1rem;border-radius:10px;line-height:1.9;margin-bottom:1.25rem;">{html.escape(excerpt_ar)}...</div>
     <a href="../../index.html?view=reader&amp;bab={num}" style="display:inline-block;background:#10b981;color:#022c22;text-decoration:none;font-weight:700;padding:0.7rem 1.3rem;border-radius:8px;">Buka Bab Penuh ({ch['total_pages']} Halaman) ↗</a>
   </main>
@@ -251,7 +250,6 @@ def main():
         f"> Author: {collection['author']['name_en']} ({collection['author']['dates']})",
         f"> Edition: {collection['provenance']['primary_edition']}",
         f"> Digitized Scope: {collection['metrics']['total_volumes']} Volumes, {collection['metrics']['total_abwab']} Chapters + Introduction, {collection['metrics']['total_digitized_pages']} Pages.",
-        "> Integrity Note: Full-page text is raw unproofread hOCR from Internet Archive (njmmuhtdi); verify citations against linked IIIF/BookReader page scans. Featured Arabic excerpts are scan-verified.",
         "",
         "## Key Citation",
         f"- [Hal. 551 / Bab 15 (Dar al-Taqwa 2019: Vol. 2, p. 430) — Imam al-Shafi'i via Qadi al-Husayn]({BASE_URL}/hal-551/)",

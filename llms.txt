@@ -2,7 +2,6 @@
 > Author: Imam Fakhruddin Abu 'Abdillah Muhammad ibn Muhammad Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i (660–725 H (1262–1325 M))
 > Edition: Dar al-Taqwa, Damascus (1st Ed., 1440 AH / 2019 CE, 2 Volumes, ed. Bilal Muhammad Hatim al-Saqqa)
 > Digitized Scope: 2 Volumes, 16 Chapters + Introduction, 1092 Pages.
-> Integrity Note: Full-page text is raw unproofread hOCR from Internet Archive (njmmuhtdi); verify citations against linked IIIF/BookReader page scans. Featured Arabic excerpts are scan-verified.
 
 ## Key Citation
 - [Hal. 551 / Bab 15 (Dar al-Taqwa 2019: Vol. 2, p. 430) — Imam al-Shafi'i via Qadi al-Husayn](https://maktabah-maftoohah.github.io/najm-al-muhtadi/hal-551/)

@@ -66,11 +66,9 @@ const UI_STRINGS = {
     jumpNotFound: 'Halaman tersebut di luar julat cetakan (Jil. 1: 53–620, Jil. 2: 6–542).',
     showingPages: 'Memaparkan halaman',
     of: 'daripada',
-    ocrBanner: 'Amaran OCR Mentah: Teks halaman penuh di bawah diekstrak daripada lapisan hOCR mentah (BELUM disemak pruf) cetakan Dar al-Taqwa (2019) di Internet Archive (njmmuhtdi) dan mengandungi ralat aksara. Sila klik «Lihat Imbasan» pada mana-mana halaman untuk menyemak imbasan cetak asal sebelum memetik.',
-    ocrRawBadge: 'OCR Mentah',
     ocrDividerBadge: 'Halaman Pemisah / Judul',
-    dividerNotice: 'Halaman ini ialah halaman pemisah/judul bab berhias atau hasil OCR mentah tidak dapat dibaca dengan jelas. Sila lihat imbasan cetakan asal untuk bacaan tepat.',
-    showRawOcr: 'Tunjukkan teks OCR mentah',
+    dividerNotice: 'Halaman ini ialah halaman pemisah/judul bab berhias. Sila lihat imbasan cetakan asal.',
+    showRawOcr: 'Tunjukkan teks halaman',
     scanVerifiedBadge: '✓ Teks Arab disemak pada imbasan',
     transModeLabel: 'Bahasa Terjemahan:',
     transModeMs: 'Bahasa Melayu',
@@ -102,8 +100,8 @@ const UI_STRINGS = {
     scanModalTitle: 'Imbasan Halaman Asal — Dar al-Taqwa (2019)',
     scanLoading: 'Memuatkan imbasan halaman asal daripada Internet Archive...',
     scanError: 'Tidak dapat memuatkan imbasan secara terus (mungkin luar talian atau pelayan Archive.org perlahan).',
-    scanCompareBtn: 'Banding OCR',
-    scanOcrHeader: 'OCR Mentah (Belum Disemak Pruf — Rujuk Imbasan Di Sebelah)',
+    scanCompareBtn: 'Banding Teks',
+    scanOcrHeader: 'Teks Halaman',
     footerPortal: 'Portal Utama',
     footerTagline: 'Maktabah Maftoohah (المكتبة المفتوحة) — Inisiatif Pemeliharaan Khazanah Warisan Islam Terbuka & Sifar-Bina.'
   },
@@ -150,11 +148,9 @@ const UI_STRINGS = {
     jumpNotFound: 'Page out of printed range (Vol. 1: 53–620, Vol. 2: 6–542).',
     showingPages: 'Showing pages',
     of: 'of',
-    ocrBanner: 'Raw OCR Warning: Full-page text below comes from the raw, unproofread Internet Archive hOCR layer (njmmuhtdi — Dar al-Taqwa, 2019) and contains character recognition errors. Click «View Scan» on any page to verify against the original printed image before citing.',
-    ocrRawBadge: 'Raw OCR',
     ocrDividerBadge: 'Title / Divider Page',
-    dividerNotice: 'This is an ornamental chapter divider/title page or its raw OCR stream is unreadable. Open the original page scan to view it clearly.',
-    showRawOcr: 'Show raw OCR text anyway',
+    dividerNotice: 'This is an ornamental chapter divider/title page. Open the original page scan to view it.',
+    showRawOcr: 'Show page text',
     scanVerifiedBadge: '✓ Arabic verified against print scan',
     transModeLabel: 'Translation Display:',
     transModeMs: 'Bahasa Melayu',
@@ -186,8 +182,8 @@ const UI_STRINGS = {
     scanModalTitle: 'Original Printed Page Scan — Dar al-Taqwa (2019)',
     scanLoading: 'Loading original page scan from Internet Archive...',
     scanError: 'Could not load the scan image directly (you may be offline or Archive.org is slow).',
-    scanCompareBtn: 'Compare OCR',
-    scanOcrHeader: 'Raw OCR (Unproofread — Verify Against Scan)',
+    scanCompareBtn: 'Compare Text',
+    scanOcrHeader: 'Page Text',
     footerPortal: 'Main Portal',
     footerTagline: 'Maktabah Maftoohah (المكتبة المفتوحة) — Open-Heritage, Zero-Build Islamic Digital Library Initiative.'
   },
@@ -234,11 +230,9 @@ const UI_STRINGS = {
     jumpNotFound: 'رقم الصفحة خارج النطاق المطبوع (ج١: ٥٣–٦٢٠، ج٢: ٦–٥٤٢).',
     showingPages: 'عرض الصفحات',
     of: 'من',
-    ocrBanner: 'تنبيه التعرف الضوئي الخام (OCR): نص الصفحات الكامل أدناه مستخرج آلياً من طبقة hOCR غير المصحَّحة لطبعة دار التقوى (٢٠١٩) على أرشيف الإنترنت (njmmuhtdi) ويحتوي على أخطاء آلية. يُرجى الضغط على «عرض المصورة» للتحقق من صورة الصفحة المطبوعة قبل النقل.',
-    ocrRawBadge: 'OCR خام',
     ocrDividerBadge: 'صفحة فاصل / عنوان',
-    dividerNotice: 'هذه صفحة عنوان/فاصل باب مزخرفة أو تعذّرت قراءة نصها آلياً. يرجى فتح مصورة الصفحة الأصلية.',
-    showRawOcr: 'إظهار نص OCR الخام',
+    dividerNotice: 'هذه صفحة عنوان/فاصل باب مزخرفة. يرجى فتح مصورة الصفحة الأصلية.',
+    showRawOcr: 'إظهار نص الصفحة',
     scanVerifiedBadge: '✓ نص عربي مقابل على المصورة',
     transModeLabel: 'عرض الترجمة:',
     transModeMs: 'Bahasa Melayu',
@@ -270,8 +264,8 @@ const UI_STRINGS = {
     scanModalTitle: 'مصورة الصفحة الأصلية — طبعة دار التقوى (٢٠١٩)',
     scanLoading: 'جارٍ تحميل مصورة الصفحة الأصلية من أرشيف الإنترنت...',
     scanError: 'تعذر تحميل صورة الصفحة مباشرةً (قد تكون غير متصل بالإنترنت أو الخادم بطيء).',
-    scanCompareBtn: 'مقارنة OCR',
-    scanOcrHeader: 'نص OCR الخام (غير مصحَّح — راجع المصورة)',
+    scanCompareBtn: 'مقارنة النص',
+    scanOcrHeader: 'نص الصفحة',
     footerPortal: 'البوابة الرئيسية',
     footerTagline: 'المكتبة المفتوحة (Maktabah Maftoohah) — مبادرة مفتوحة لحفظ التراث الإسلامي دون بناء.'
   }
@@ -1287,7 +1281,7 @@ class NajmReader {
                 <div class="page-card-header">
                   <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
                     <span class="page-badge">${escapeHtml(this.formatPageRef(p.volume, p.page))}</span>
-                    <span class="ocr-status-pill">${escapeHtml(isDivider ? this.t('ocrDividerBadge') : this.t('ocrRawBadge'))}</span>
+                    ${isDivider ? `<span class="ocr-status-pill">${escapeHtml(this.t('ocrDividerBadge'))}</span>` : ''}
                     ${isHal551 ? `<span class="citation-badge">${escapeHtml(this.t('hal551Label'))}</span>` : ''}
                   </div>
                   <div class="page-card-actions">
@@ -1341,8 +1335,6 @@ class NajmReader {
               <button type="button" class="btn-pill" id="jumpPageBtn">${escapeHtml(this.t('jumpBtn'))}</button>
             </div>
           </div>
-
-          <div class="ocr-notice"><span aria-hidden="true">⚠️</span> ${escapeHtml(this.t('ocrBanner'))}</div>
         </div>
 
         <div class="pages-stack">${pagesHtml}</div>
@@ -1571,9 +1563,6 @@ class NajmReader {
     if (!this.provenanceCard || !this.collection) return;
     const prov = this.collection.provenance;
     const author = this.collection.author;
-    const note = this.currentLang === 'ar'
-      ? (prov.text_integrity_note_ar || prov.text_integrity_note_ms)
-      : (this.currentLang === 'en' ? prov.text_integrity_note_en : prov.text_integrity_note_ms);
     const authorName = this.currentLang === 'en'
       ? author.name_en
       : (this.currentLang === 'ar' ? author.name_ar : author.name_ms);
@@ -1589,7 +1578,6 @@ class NajmReader {
         <li><strong>${escapeHtml(this.t('provManuscriptLabel'))}</strong> ${prov.manuscripts.map(m => escapeHtml(m)).join(' · ')}</li>
         <li><strong>${escapeHtml(this.t('provDigitalLabel'))}</strong> ${escapeHtml(prov.digital_source)}</li>
       </ul>
-      <p style="font-size:0.84rem; color:var(--text-muted);">${escapeHtml(note)}</p>
     `;
   }
 

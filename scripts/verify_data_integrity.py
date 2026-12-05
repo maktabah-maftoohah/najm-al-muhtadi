@@ -25,7 +25,6 @@ def test_data():
     prov = col.get("provenance", {})
     assert prov.get("primary_edition"), "Missing provenance.primary_edition"
     assert prov.get("archive_item") == "njmmuhtdi", "Missing provenance.archive_item"
-    assert prov.get("text_integrity_note_ms") and prov.get("text_integrity_note_en"), "Missing bilingual integrity notes"
 
     chapters = col.get("chapters", [])
     assert len(chapters) == 17, f"Expected 17 chapters (Intro + 16 Abwab), got {len(chapters)}"

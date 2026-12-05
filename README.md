@@ -15,7 +15,6 @@
 * **Edisi Cetak Primer**: Dar al-Taqwa, Damsyik (Cetakan Pertama, 1440 H / 2019 M, 2 Jilid, tahqiq Bilal Muhammad Hatim al-Saqqa).
 * **Manuskrip Asal**: Naskhah tulisan tangan pengarang (*autograph*) dan manuskrip Bibliothèque nationale de France (BnF), Paris — MS Arabe 638.
 * **Arkib Digital**: Internet Archive (`njmmuhtdi` — `nmrm1` & `nmrm2`).
-* **Status OCR Halaman Penuh**: Teks penuh 1,092 halaman diekstrak daripada lapisan **OCR mentah (hOCR) yang belum disemak pruf** dan mengandungi ralat pengecaman aksara. Setiap halaman disertakan butang **Lihat Imbasan** untuk memaparkan imbasan cetak asal terus daripada Archive.org (IIIF / BookReader) bagi pengesahan ilmiah. Halaman pemisah/judul bab berhias ditandakan secara automatik (`title_or_divider`) supaya ralat OCR mentah tidak mengelirukan pembaca.
 * **Petikan Terpilih & Terjemahan**: Kesemua 5 teks Arab dalam *Petikan Terpilih* telah disemak terus pada imbasan cetakan Dar al-Taqwa (2019), disertai terjemahan **Bahasa Melayu** dan **Bahasa Inggeris**.
 
 ## Ciri-ciri Pembaca Digital

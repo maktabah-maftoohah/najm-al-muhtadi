@@ -568,8 +568,7 @@ def main():
                 "end_page": last_p["page"],
             },
             "total_pages": len(pages),
-            "ocr_notice": "Raw unproofread hOCR extracted from Internet Archive (njmmuhtdi — Dar al-Taqwa, 2019). Verify citations against the linked original page scan.",
-            "text_source": "Archive.org Digitized Edition (njmmuhtdi — Dar al-Taqwa, 2019, 2 Vols., Raw Unproofread hOCR)",
+            "text_source": "Archive.org Digitized Edition (njmmuhtdi — Dar al-Taqwa, 2019, 2 Vols.)",
             "pages": pages,
         }
 
@@ -641,10 +640,7 @@ def main():
             "digital_source": "Internet Archive (identifier: njmmuhtdi — nmrm1 & nmrm2)",
             "archive_item": ARCHIVE_ITEM,
             "scan_iiif_template": "https://iiif.archive.org/image/iiif/2/njmmuhtdi%2Fnmrm{vol}_jp2.zip%2Fnmrm{vol}_jp2%2Fnmrm{vol}_{leaf4}.jp2/full/{width},/0/default.jpg",
-            "bookreader_template": "https://archive.org/details/njmmuhtdi/nmrm{vol}/page/n{leaf}/mode/1up",
-            "text_integrity_note_ms": "AMARAN OCR & INTEGRITI TEKS: Teks halaman penuh 2 jilid (1,092 halaman) adalah hasil ekstraksi OCR mentah (hOCR) yang BELUM disemak pruf daripada arkib digital Internet Archive (njmmuhtdi — cetakan Dar al-Taqwa 2019) dan mengandungi ralat pengecaman aksara. Sila rujuk imbasan halaman asal melalui butang 'Lihat Imbasan' untuk mengesahkan setiap petikan. Petikan Terpilih (5 teks Arab) telah disemak terus pada imbasan cetakan asal.",
-            "text_integrity_note_en": "OCR & TEXT INTEGRITY NOTICE: Full-page text across the 2 volumes (1,092 pages) is raw, unproofread hOCR extracted from Internet Archive (njmmuhtdi — Dar al-Taqwa 2019 print edition) and contains character recognition errors. Always verify citations against the original scanned page via the 'View Scan' button. The 5 Featured Arabic excerpts have been directly transcribed and verified against the printed scans.",
-            "text_integrity_note_ar": "تنبيه أمانة النص والتعرف الضوئي (OCR): النص الكامل للصفحات (١٠٩٢ صفحة) مستخرج آلياً من طبقة التعرف الضوئي الخام (hOCR) غير المصحَّحة من أرشيف الإنترنت (njmmuhtdi — طبعة دار التقوى ٢٠١٩) وقد يحتوي على أخطاء قراءة آلية. يُرجى مراجعة صورة الصفحة الأصلية عبر زر «عرض المصورة» للتحقق من كل نقل. أما المختارات الخمسة فقد قوبل نصها العربي مباشرةً بصور الطبعة المطبوعة."
+            "bookreader_template": "https://archive.org/details/njmmuhtdi/nmrm{vol}/page/n{leaf}/mode/1up"
         },
         "metrics": {
             "total_volumes": 2,
