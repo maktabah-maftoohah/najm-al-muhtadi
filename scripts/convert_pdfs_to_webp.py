@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Convert local Archive.org PDFs (pdf/nmrm1.pdf, pdf/nmrm2.pdf) into
+Convert local PDFs (pdf/nmrm1.pdf, pdf/nmrm2.pdf) into
 compressed, self-hosted WebP page images under pages/v1/ and pages/v2/.
 
 Output layout:

@@ -18,7 +18,7 @@
 
 ## Ciri-ciri Pembaca Digital
 
-* **Pemapar Imbasan Halaman Asal (*Scan Viewer*)**: Paparan imbasan resolusi tinggi pada setiap halaman dengan kawalan zum, navigasi halaman, pautan terus ke Archive.org BookReader, dan mod perbandingan bersebelahan dengan OCR.
+* **Pemapar Imbasan Halaman & Flipbook RTL**: Paparan imbasan WebP berhos kendiri (`pages/v1/`, `pages/v2/`) terus pada setiap halaman dan dalam [`flipbook.html`](flipbook.html) dengan kawalan zum, navigasi halaman, dan mod perbandingan teks.
 * **Sifar-Bina (*Zero-Build Vanilla ES6*)**: Berjalan terus pada pelayar moden tanpa kompilasi atau pergantungan luaran.
 * **Luar Talian (*Offline-First PWA*)**: Service Worker (`sw.js`) menggunakan strategi *stale-while-revalidate* agar kemas kini data sampai kepada pengguna.
 * **Carian Penuh Kitab (Tanpa Baris)**: Carian selari merentasi kesemua 17 fail bab dengan petikan konteks tepat dan sorotan teks Arab berbaris.

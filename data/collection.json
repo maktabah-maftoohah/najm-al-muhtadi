@@ -16,9 +16,8 @@
       "Author's Autograph Manuscript (نسخة بخط المؤلف)",
       "Bibliothèque nationale de France (BnF), Paris — MS Arabe 638"
     ],
-    "archive_item": "njmmuhtdi",
-    "scan_iiif_template": "https://iiif.archive.org/image/iiif/2/njmmuhtdi%2Fnmrm{vol}_jp2.zip%2Fnmrm{vol}_jp2%2Fnmrm{vol}_{leaf4}.jp2/full/{width},/0/default.jpg",
-    "bookreader_template": "https://archive.org/details/njmmuhtdi/nmrm{vol}/page/n{leaf}/mode/1up"
+    "page_image_template": "./pages/v{vol}/{leaf4}.webp",
+    "flipbook_template": "./flipbook.html?vol={vol}&leaf={leaf}"
   },
   "metrics": {
     "total_volumes": 2,
@@ -97,7 +96,7 @@
       "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), Bab 15, Jil. 2, hlm. 430 (daun imbasan 429). Nota kaki muhaqqiq pada halaman asal merujuk: Rawdat al-Talibin (11/240) & Kifayat al-Nabih (4/24). Catatan rujukan Nusantara sering menyebut 'hal. 551' merujuk penomboran manuskrip/petikan sekunder terdahulu; sila rujuk imbasan asal cetakan 2019 melalui butang Lihat Imbasan.",
       "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scan, Chapter 15, Vol. 2, p. 430 (scan leaf 429). Editor's footnotes on the printed page cite Rawdat al-Talibin (11/240) and Kifayat al-Nabih (4/24). Secondary citations in Nusantara discourse frequently refer to 'p. 551' from earlier manuscript/citation pagination; verify directly against the linked 2019 page scan.",
       "scan_image_url": "./pages/v2/0429.webp",
-      "bookreader_url": "./flipbook.html?vol=2&leaf=429"
+      "flipbook_url": "./flipbook.html?vol=2&leaf=429"
     },
     {
       "id": "muqaddimah-khutbah-tanzih",
@@ -121,7 +120,7 @@
       "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), Mukadimah (Khutbat al-Kitab), Jil. 1, hlm. 53–54 (daun imbasan 52–53).",
       "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scans, Opening Address (Khutbat al-Kitab), Vol. 1, pp. 53–54 (scan leaves 52–53).",
       "scan_image_url": "./pages/v1/0053.webp",
-      "bookreader_url": "./flipbook.html?vol=1&leaf=53"
+      "flipbook_url": "./flipbook.html?vol=1&leaf=53"
     },
     {
       "id": "muqaddimah-manhaj-16-bab",
@@ -145,7 +144,7 @@
       "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), Mukadimah (Manhaj al-Mu'allif), Jil. 1, hlm. 140–141 (daun imbasan 139–140).",
       "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scans, Author's Methodology, Vol. 1, pp. 140–141 (scan leaves 139–140).",
       "scan_image_url": "./pages/v1/0139.webp",
-      "bookreader_url": "./flipbook.html?vol=1&leaf=139"
+      "flipbook_url": "./flipbook.html?vol=1&leaf=139"
     },
     {
       "id": "bab-12-kalamullah",
@@ -169,7 +168,7 @@
       "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), pembukaan Bab 12, Jil. 2, hlm. 353 (daun imbasan 352).",
       "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scan, opening of Chapter 12, Vol. 2, p. 353 (scan leaf 352).",
       "scan_image_url": "./pages/v2/0352.webp",
-      "bookreader_url": "./flipbook.html?vol=2&leaf=352"
+      "flipbook_url": "./flipbook.html?vol=2&leaf=352"
     },
     {
       "id": "bab-13-tawil-mutasyabihat",
@@ -193,7 +192,7 @@
       "provenance_note_ms": "Disemak terus pada imbasan cetakan Dar al-Taqwa (2019), pembukaan Bab 13, Jil. 2, hlm. 389 (daun imbasan 388).",
       "provenance_note_en": "Verified directly against the Dar al-Taqwa (2019) print scan, opening of Chapter 13, Vol. 2, p. 389 (scan leaf 388).",
       "scan_image_url": "./pages/v2/0388.webp",
-      "bookreader_url": "./flipbook.html?vol=2&leaf=388"
+      "flipbook_url": "./flipbook.html?vol=2&leaf=388"
     }
   ],
   "chapters": [

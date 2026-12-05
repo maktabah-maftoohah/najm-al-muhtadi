@@ -24,7 +24,8 @@ def test_data():
     assert col.get("title_ar") == "نجم المهتدي ورجم المعتدي"
     prov = col.get("provenance", {})
     assert prov.get("primary_edition"), "Missing provenance.primary_edition"
-    assert prov.get("archive_item") == "njmmuhtdi", "Missing provenance.archive_item"
+    assert prov.get("page_image_template") == "./pages/v{vol}/{leaf4}.webp", "Missing self-hosted page_image_template"
+    assert prov.get("flipbook_template") == "./flipbook.html?vol={vol}&leaf={leaf}", "Missing flipbook_template"
 
     chapters = col.get("chapters", [])
     assert len(chapters) == 17, f"Expected 17 chapters (Intro + 16 Abwab), got {len(chapters)}"
@@ -56,6 +57,8 @@ def test_data():
 
             assert p.get("page_type") in ("text", "title_or_divider"), f"Invalid page_type on V{vol} p.{pg}"
             assert p.get("ocr_status") in ("ocr_raw", "ocr_unreadable"), f"Invalid ocr_status on V{vol} p.{pg}"
+            webp_path = root / "pages" / f"v{vol}" / f"{lf:04d}.webp"
+            assert webp_path.exists(), f"Missing self-hosted WebP scan: {webp_path}"
             if p["page_type"] == "title_or_divider":
                 divider_pages += 1
             else:
@@ -77,7 +80,7 @@ def test_data():
         assert fp.get("verification_status") == "scan_verified", f"{fid}: missing scan_verified status"
         assert fp.get("transcription_source"), f"{fid}: missing transcription_source"
         assert fp.get("translation_ms") and fp.get("translation_en"), f"{fid}: missing MS or EN translation"
-        assert fp.get("scan_image_url") and fp.get("bookreader_url"), f"{fid}: missing scan URLs"
+        assert fp.get("scan_image_url") and fp.get("flipbook_url"), f"{fid}: missing scan_image_url or flipbook_url"
         assert fp["print_page"] == fp["leaf"] + 1, f"{fid}: print_page != leaf + 1"
 
         words = [w for w in normalize_arabic(fp["arabic"]).split() if len(w) >= 2]

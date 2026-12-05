@@ -1,6 +1,6 @@
 /**
  * Maktabah Maftoohah — Najm al-Muhtadi
- * Arabic-aware search, pagination, and Archive.org scan utilities
+ * Arabic-aware search, pagination, and self-hosted page scan utilities
  * (Pure ES6 module — zero DOM dependencies so it can be unit-tested directly in Node.)
  */
 

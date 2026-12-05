@@ -4,7 +4,7 @@
  *
  * Features:
  * - Verified printed page numbering (Dar al-Taqwa 2019: printed_page = leaf + 1)
- * - Integrated Archive.org IIIF Page Scan Viewer with zoom, prev/next & OCR comparison
+ * - Integrated Self-Hosted Page Scan Viewer & RTL Flipbook links
  * - Full Bahasa Melayu (ms), English (en), and Arabic (ar) UI & dual-language translations
  * - Transparent OCR & scan-verified provenance badges
  * - Diacritic-insensitive full-book parallel search with original-offset snippets & highlighting
@@ -850,7 +850,7 @@ class NajmReader {
       this.scanZoomResetBtn.textContent = `${zoom}%`;
     }
 
-    // Load scan image with IIIF primary -> Archive.org download fallback -> clear error link
+    // Load self-hosted WebP scan image
     if (this.scanLoading) {
       this.scanLoading.hidden = false;
       this.scanLoading.textContent = this.t('scanLoading');

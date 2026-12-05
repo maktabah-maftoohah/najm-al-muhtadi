@@ -6,14 +6,14 @@ Author: Imam Fakhruddin Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i (660-7
 
 Source:
   Digitized 2-volume edition (Dar al-Taqwa, Damascus, 1440 AH / 2019 CE,
-  ed. Bilal Muhammad Hatim al-Saqqa; based on Autograph MS & BnF Paris Arabe 638)
-  via Internet Archive (identifier: njmmuhtdi).
+  ed. Bilal Muhammad Hatim al-Saqqa; based on Autograph MS & BnF Paris Arabe 638).
+  Page scans are self-hosted as compressed WebP images under pages/v1/ and pages/v2/.
 
 Invariant:
   Strictly deterministic extraction and whitespace/margin-artifact cleanup only.
   Zero text generation or fabrication. UTF-8 without BOM.
-  Printed page mapping verified directly against Archive.org page scans:
-    printed_page = leaf + 1 for both Volume 1 (nmrm1) and Volume 2 (nmrm2).
+  Printed page mapping verified directly against page scans:
+    printed_page = leaf + 1 for both Volume 1 and Volume 2.
 """
 
 import argparse
@@ -21,14 +21,12 @@ import gzip
 import json
 import os
 import re
-import urllib.request
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 CHAPTERS_DIR = DATA_DIR / "chapters"
 
-ARCHIVE_ITEM = "njmmuhtdi"
 REQUIRED_FILES = [
     "nmrm1_hocr_pageindex.json.gz",
     "nmrm1_hocr_searchtext.txt.gz",
@@ -37,12 +35,12 @@ REQUIRED_FILES = [
 ]
 
 
-def make_scan_image_url(vol: int, leaf: int, width: int = 880) -> str:
+def make_scan_image_url(vol: int, leaf: int) -> str:
     """Self-hosted compressed WebP page image URL for a volume leaf."""
     return f"./pages/v{vol}/{leaf:04d}.webp"
 
 
-def make_bookreader_url(vol: int, leaf: int) -> str:
+def make_flipbook_url(vol: int, leaf: int) -> str:
     """Direct Flipbook URL targeting a specific volume and leaf."""
     return f"./flipbook.html?vol={vol}&leaf={leaf}"
 
@@ -240,7 +238,7 @@ CHAPTER_DEFS = [
 ]
 
 # Key featured passages:
-# - Arabic text transcribed verbatim and verified directly against Dar al-Taqwa (2019) scans via Archive.org (njmmuhtdi).
+# - Arabic text transcribed verbatim and verified directly against Dar al-Taqwa (2019) page scans.
 # - Accompanied by Malay (MS) & English (EN) translations.
 FEATURED_PASSAGES = [
     {
@@ -357,7 +355,7 @@ FEATURED_PASSAGES = [
 
 
 def find_source_dir() -> Path:
-    """Locate downloaded Archive.org files in scratch or local cache, downloading if missing."""
+    """Locate local digitized hOCR source files in scratch/ or NAJM_SRC_DIR."""
     candidates = [
         Path(os.environ.get("NAJM_SRC_DIR", "")) if os.environ.get("NAJM_SRC_DIR") else None,
         PROJECT_ROOT / "scratch",
@@ -365,18 +363,10 @@ def find_source_dir() -> Path:
     for c in candidates:
         if c and c.exists() and all((c / fn).exists() for fn in REQUIRED_FILES):
             return c
-
-    cache_dir = PROJECT_ROOT / "scratch"
-    cache_dir.mkdir(parents=True, exist_ok=True)
-    for fn in REQUIRED_FILES:
-        out = cache_dir / fn
-        if not out.exists():
-            url = f"https://archive.org/download/{ARCHIVE_ITEM}/{fn}"
-            print(f"Downloading {url} ...")
-            req = urllib.request.Request(url, headers={"User-Agent": "MaktabahMaftoohah/1.0"})
-            with urllib.request.urlopen(req, timeout=60) as resp, open(out, "wb") as f:
-                f.write(resp.read())
-    return cache_dir
+    raise FileNotFoundError(
+        "Raw hOCR source files not found in scratch/ or NAJM_SRC_DIR. "
+        "Run with --from-existing to rebuild from data/chapters/*.json."
+    )
 
 
 ARABIC_CHAR_RE = re.compile(r"[\u0600-\u06FF]")
@@ -493,7 +483,7 @@ def main():
     vol_data = None
     if not args.from_existing:
         src_dir = find_source_dir()
-        print(f"Using Archive.org digitized source from: {src_dir}")
+        print(f"Using local digitized source from: {src_dir}")
         vol_data = {
             1: load_volume_pages(src_dir, 1),
             2: load_volume_pages(src_dir, 2),
@@ -606,12 +596,12 @@ def main():
 
         print(f"  [OK] {chapter_file}: {len(pages):3d} pages (V{first_p['volume']} p.{first_p['page']} - V{last_p['volume']} p.{last_p['page']})")
 
-    # Attach scan URLs to featured passages
+    # Attach self-hosted WebP scan & flipbook URLs to featured passages
     enriched_featured = []
     for fp in FEATURED_PASSAGES:
         item = dict(fp)
-        item["scan_image_url"] = make_scan_image_url(fp["volume"], fp["leaf"], 1000)
-        item["bookreader_url"] = make_bookreader_url(fp["volume"], fp["leaf"])
+        item["scan_image_url"] = make_scan_image_url(fp["volume"], fp["leaf"])
+        item["flipbook_url"] = make_flipbook_url(fp["volume"], fp["leaf"])
         enriched_featured.append(item)
 
     collection_payload = {
@@ -632,9 +622,8 @@ def main():
                 "Author's Autograph Manuscript (نسخة بخط المؤلف)",
                 "Bibliothèque nationale de France (BnF), Paris — MS Arabe 638"
             ],
-            "archive_item": ARCHIVE_ITEM,
-            "scan_iiif_template": "https://iiif.archive.org/image/iiif/2/njmmuhtdi%2Fnmrm{vol}_jp2.zip%2Fnmrm{vol}_jp2%2Fnmrm{vol}_{leaf4}.jp2/full/{width},/0/default.jpg",
-            "bookreader_template": "https://archive.org/details/njmmuhtdi/nmrm{vol}/page/n{leaf}/mode/1up"
+            "page_image_template": "./pages/v{vol}/{leaf4}.webp",
+            "flipbook_template": "./flipbook.html?vol={vol}&leaf={leaf}"
         },
         "metrics": {
             "total_volumes": 2,
